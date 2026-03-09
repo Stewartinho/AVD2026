@@ -1,6 +1,38 @@
-= Proposal
+#set page(
+  paper: "a4",
+  margin: (x: 1.8cm, y:1.5cm))
 
-== Introduction
+#set heading(numbering: "1.")
+
+#set text(
+  font: "New Computer Modern",
+  size: 10pt
+)
+
+#set par(
+  justify: true,
+  leading: 0.52em,
+)
+
+#show title: set align(center)
+
+#title[AVD: REPORT]
+
+#grid(
+  columns: (1fr, 1fr),
+  align(center)[
+    Luís Barata \
+    Universidade de Coimbra \
+    2022217172
+  ],
+  align(center)[
+    Vasco Costa \
+    Universidade de Coimbra \
+    3.14
+  ]
+)
+
+= Introduction
 
 Formula One (F1) is widely regarded as the most watched motorsport in the world and ranks among the most globally followed sports. With races and fan communities distributed across multiple continents, the sport attracts a vast international audience. However, despite its popularity, F1 is also subject to significant criticism and skepticism.
 
@@ -10,6 +42,7 @@ While such a claim may appear reasonable from the perspective of a casual sports
 
 This question forms the core motivation of the present project. Our work focuses on the analysis of Formula One data in order to explore the relationship between driver performance and car performance. The project was selected due to a shared interest in sports within the team—while one of the authors is already an F1 enthusiast, the other has limited familiarity with the sport. Through this project, we aim not only to analyze the sport from a data-driven perspective but also to better understand the factors that shape competition in Formula One.
 
+= Proposal
 == Target Audience and Related Work
 
 The project will consist of a web-based platform featuring interactive dashboards that present and analyze Formula One data. The analysis will primarily focus on recent seasons, as these provide more comprehensive telemetry and performance data. Historical data may also be included to provide context, although older seasons typically lack the level of detail required for deeper analytical studies.
