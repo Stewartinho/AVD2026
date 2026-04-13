@@ -1,0 +1,146 @@
+
+=================================================================
+FILE: _extended_timing_data  [0.82 MB]
+  data type: tuple
+  tuple length: 3
+  --- tuple[0] type: DataFrame ---
+    shape: (921, 18)
+    columns: ['Time', 'Driver', 'LapTime', 'NumberOfLaps', 'NumberOfPitStops', 'PitOutTime', 'PitInTime', 'Sector1Time', 'Sector2Time', 'Sector3Time', 'Sector1SessionTime', 'Sector2SessionTime', 'Sector3SessionTime', 'SpeedI1', 'SpeedI2', 'SpeedFL', 'SpeedST', 'IsPersonalBest']
+    sample:
+                    Time Driver LapTime  NumberOfLaps  NumberOfPitStops             PitOutTime              PitInTime            Sector1Time            Sector2Time            Sector3Time     Sector1SessionTime     Sector2SessionTime     Sector3SessionTime  SpeedI1  SpeedI2  SpeedFL  SpeedST  IsPersonalBest
+0 0 days 01:12:57.726000      4     NaT             1                 0 0 days 00:19:13.998000                    NaT                    NaT 0 days 00:00:20.913000 0 days 00:00:54.007000                    NaT 0 days 01:12:03.826000 0 days 01:12:57.784000    242.0    284.0    269.0    227.0           False
+1 0 days 01:15:47.663000      4     NaT             2                 0                    NaT 0 days 01:15:36.644000 0 days 00:00:58.907000 0 days 00:00:38.076000 0 days 00:01:12.905000 0 days 01:13:56.774000 0 days 01:14:34.847000 0 days 01:15:47.721000     68.0    223.0      NaN    242.0           False
+  --- tuple[1] type: DataFrame ---
+    shape: (19234, 5)
+    columns: ['Time', 'Driver', 'Position', 'GapToLeader', 'IntervalToPositionAhead']
+    sample:
+                    Time Driver  Position GapToLeader IntervalToPositionAhead
+0 0 days 00:00:04.219000      4         1         NaN                     NaN
+1 0 days 00:00:06.003000      4         1       LAP 1                   LAP 1
+  --- tuple[2] type: list ---
+    list len=3, first=datetime.timedelta(0)
+
+=================================================================
+FILE: car_data  [45.36 MB]
+  data type: dict
+  keys (first 10): ['1', '4', '5', '6', '7', '10', '12', '14', '16', '18']
+  first value type: DataFrame
+    shape: (38421, 9)
+    columns: ['Time', 'Date', 'RPM', 'Speed', 'nGear', 'Throttle', 'Brake', 'DRS', 'Source']
+    dtypes:
+Time        timedelta64[ns]
+Date         datetime64[ns]
+RPM                   int64
+Speed                 int64
+nGear                 int64
+Throttle              int64
+Brake                  bool
+DRS                   int64
+Source               object
+    sample:
+                    Time                       Date  RPM  Speed  nGear  Throttle  Brake  DRS Source
+0 0 days 00:05:16.825000 2025-03-16 03:12:38.929066    0      0      0         0  False    0    car
+1 0 days 00:05:16.825000 2025-03-16 03:12:39.204025    0      0      0         0  False    0    car
+
+=================================================================
+FILE: driver_info  [0.01 MB]
+  data type: dict
+  keys (first 10): ['4', '81', '1', '63', '22', '23', '16', '44', '10', '55']
+  first value type: dict
+    sub-keys: ['RacingNumber', 'BroadcastName', 'FullName', 'Tla', 'Line', 'TeamName', 'TeamColour', 'FirstName', 'LastName', 'Reference']
+      RacingNumber: '4'
+      BroadcastName: 'L NORRIS'
+      FullName: 'Lando NORRIS'
+      Tla: 'NOR'
+      Line: 1
+
+=================================================================
+FILE: lap_count  [0.00 MB]
+  data type: dict
+  keys (first 10): ['Time', 'TotalLaps', 'CurrentLap']
+  first value type: list
+    list len=58, first=datetime.timedelta(seconds=6, microseconds=21000)
+
+=================================================================
+FILE: position_data  [50.53 MB]
+  data type: dict
+  keys (first 10): ['1', '4', '5', '6', '7', '10', '12', '14', '16', '18']
+  first value type: DataFrame
+    shape: (39559, 7)
+    columns: ['Time', 'Date', 'Status', 'X', 'Y', 'Z', 'Source']
+    dtypes:
+Time      timedelta64[ns]
+Date       datetime64[ns]
+Status             object
+X                   int64
+Y                   int64
+Z                   int64
+Source             object
+    sample:
+                    Time                       Date   Status  X  Y  Z Source
+0 0 days 00:04:33.190000 2025-03-16 03:11:55.448204  OnTrack  0  0  0    pos
+1 0 days 00:04:33.190000 2025-03-16 03:11:55.808149  OnTrack  0  0  0    pos
+
+=================================================================
+FILE: race_control_messages  [0.01 MB]
+  data type: dict
+  keys (first 10): ['Time', 'Category', 'Message', 'Status', 'Flag', 'Scope', 'Sector', 'RacingNumber', 'Lap']
+  first value type: list
+    list len=113, first=datetime.datetime(2025, 3, 16, 3, 15, 5)
+
+=================================================================
+FILE: session_info  [0.00 MB]
+  data type: dict
+  keys (first 10): ['Meeting', 'ArchiveStatus', 'Key', 'Type', 'Name', 'StartDate', 'EndDate', 'GmtOffset', 'Path']
+  first value type: dict
+    sub-keys: ['Key', 'Name', 'OfficialName', 'Location', 'Number', 'Country', 'Circuit']
+      Key: 1254
+      Name: 'Australian Grand Prix'
+      OfficialName: 'FORMULA 1 LOUIS VUITTON AUSTRALIAN GRAND PRIX 2025'
+      Location: 'Melbourne'
+      Number: 1
+
+=================================================================
+FILE: session_status_data  [0.00 MB]
+  data type: dict
+  keys (first 10): ['Time', 'Status']
+  first value type: list
+    list len=5, first=datetime.timedelta(seconds=6, microseconds=890000)
+
+=================================================================
+FILE: timing_app_data  [0.11 MB]
+  data type: DataFrame
+  shape: (1599, 13)
+  columns: ['LapNumber', 'Driver', 'LapTime', 'Stint', 'TotalLaps', 'Compound', 'New', 'TyresNotChanged', 'Time', 'LapFlags', 'LapCountTime', 'StartLaps', 'Outlap']
+  dtypes:
+LapNumber                  float64
+Driver                      object
+LapTime            timedelta64[ns]
+Stint                        int64
+TotalLaps                  float64
+Compound                    object
+New                         object
+TyresNotChanged             object
+Time               timedelta64[ns]
+LapFlags                   float64
+LapCountTime                object
+StartLaps                  float64
+Outlap                      object
+  sample (2 rows):
+   LapNumber Driver LapTime  Stint  TotalLaps      Compound   New TyresNotChanged                   Time  LapFlags LapCountTime  StartLaps Outlap
+0        NaN     63     NaT      0        0.0  INTERMEDIATE  True               0 0 days 00:49:45.078000       0.0         None        0.0   None
+1        NaN     14     NaT      0        0.0  INTERMEDIATE  True               0 0 days 00:49:45.078000       0.0         None        0.0   None
+
+=================================================================
+FILE: track_status_data  [0.00 MB]
+  data type: dict
+  keys (first 10): ['Time', 'Status', 'Message']
+  first value type: list
+    list len=20, first=datetime.timedelta(seconds=24, microseconds=491000)
+
+=================================================================
+FILE: weather_data  [0.01 MB]
+  data type: dict
+  keys (first 10): ['Time', 'AirTemp', 'Humidity', 'Pressure', 'Rainfall', 'TrackTemp', 'WindDirection', 'WindSpeed']
+  first value type: list
+    list len=178, first=datetime.timedelta(seconds=7, microseconds=776000)
