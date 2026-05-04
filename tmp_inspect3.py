@@ -1,7 +1,11 @@
 import pickle, os, sys
 import pandas as pd
+from pathlib import Path
 
-base = r'c:\Users\luisb\Desktop\MIACD\AVD2026\data\f1_cache\2025\2025-03-16_Australian_Grand_Prix\2025-03-16_Race'
+
+BASE_DIR = Path(__file__).resolve().parent  # directory of this script
+
+base = BASE_DIR/'data' / "cache"/ "2023" / "2023-03-05_Bahrain_Grand_Prix" / "2023-03-05_Race"
 
 files = {
     '_extended_timing_data': '_extended_timing_data.ff1pkl',
@@ -17,7 +21,7 @@ files = {
     'weather_data': 'weather_data.ff1pkl',
 }
 
-out = open(r'c:\Users\luisb\Desktop\MIACD\AVD2026\tmp_schema.txt', 'w', encoding='utf-8')
+out = open(BASE_DIR/ 'tmp_schema1.txt', 'w', encoding='utf-8')
 
 def pr(*args):
     print(*args)
@@ -77,4 +81,4 @@ for name, fname in files.items():
     inspect_data(name, data, size_mb)
 
 out.close()
-pr("\nDone! Written to tmp_schema.txt")
+pr("\nDone! Written to tmp_schema1.txt")

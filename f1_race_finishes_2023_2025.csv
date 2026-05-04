@@ -1,0 +1,539 @@
+year,race_name,date,circuit,country,position,driver_number,driver_name,driver_acronym,team,laps_completed,gap_to_leader,total_duration_seconds,dnf,dns,dsq,meeting_key,session_key
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,57.0,0,5636.736,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,2.0,11,Sergio PEREZ,PER,Red Bull Racing,57.0,11.987,5648.723,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,3.0,14,Fernando ALONSO,ALO,Aston Martin,57.0,38.637,5675.373,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,4.0,55,Carlos SAINZ,SAI,Ferrari,57.0,48.052,5684.788,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,5.0,44,Lewis HAMILTON,HAM,Mercedes,57.0,50.977,5687.713,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,6.0,18,Lance STROLL,STR,Aston Martin,57.0,54.502,5691.238,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,7.0,63,George RUSSELL,RUS,Mercedes,57.0,55.873,5692.609,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,8.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,57.0,72.647,5709.383,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,9.0,10,Pierre GASLY,GAS,Alpine,57.0,73.753,5710.489,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,10.0,23,Alexander ALBON,ALB,Williams,57.0,89.774,5726.51,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,11.0,22,Yuki TSUNODA,TSU,AlphaTauri,57.0,90.87,5727.606,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,12.0,2,Logan SARGEANT,SAR,Williams,56.0,+1 LAP,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,13.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,56.0,+1 LAP,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,14.0,21,Nyck DE VRIES,DEV,AlphaTauri,56.0,+1 LAP,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,15.0,27,Nico HULKENBERG,HUL,Haas F1 Team,56.0,+1 LAP,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,16.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,56.0,+1 LAP,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,17.0,4,Lando NORRIS,NOR,McLaren,55.0,+2 LAPS,,False,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,,31,Esteban OCON,OCO,Alpine,41.0,,,True,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,,16,Charles LECLERC,LEC,Ferrari,39.0,,,True,False,False,1141,7953
+2023,Bahrain Grand Prix,2023-03-05,Sakhir,Bahrain,,81,Oscar PIASTRI,PIA,McLaren,13.0,,,True,False,False,1141,7953
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,1.0,11,Sergio PEREZ,PER,Red Bull Racing,50.0,0,4874.894,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,2.0,1,Max VERSTAPPEN,VER,Red Bull Racing,50.0,5.355,4880.249,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,3.0,14,Fernando ALONSO,ALO,Aston Martin,50.0,20.728,4895.622,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,4.0,63,George RUSSELL,RUS,Mercedes,50.0,25.866,4900.76,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,5.0,44,Lewis HAMILTON,HAM,Mercedes,50.0,31.065,4905.959,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,6.0,55,Carlos SAINZ,SAI,Ferrari,50.0,35.876,4910.77,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,7.0,16,Charles LECLERC,LEC,Ferrari,50.0,43.162,4918.056,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,8.0,31,Esteban OCON,OCO,Alpine,50.0,52.832,4927.726,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,9.0,10,Pierre GASLY,GAS,Alpine,50.0,54.747,4929.641,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,10.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,50.0,64.826,4939.72,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,11.0,22,Yuki TSUNODA,TSU,AlphaTauri,50.0,67.494,4942.388,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,12.0,27,Nico HULKENBERG,HUL,Haas F1 Team,50.0,70.588,4945.482,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,13.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,50.0,76.06,4950.954,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,14.0,21,Nyck DE VRIES,DEV,AlphaTauri,50.0,77.478,4952.372,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,15.0,81,Oscar PIASTRI,PIA,McLaren,50.0,85.021,4959.915,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,16.0,2,Logan SARGEANT,SAR,Williams,50.0,86.293,4961.187,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,17.0,4,Lando NORRIS,NOR,McLaren,50.0,86.445,4961.339,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,18.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,49.0,+1 LAP,,False,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,,23,Alexander ALBON,ALB,Williams,27.0,,,True,False,False,1142,7779
+2023,Saudi Arabian Grand Prix,2023-03-19,Jeddah,Saudi Arabia,,18,Lance STROLL,STR,Aston Martin,16.0,,,True,False,False,1142,7779
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,58.0,0,9158.371,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,2.0,44,Lewis HAMILTON,HAM,Mercedes,58.0,0.179,9158.55,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,3.0,14,Fernando ALONSO,ALO,Aston Martin,58.0,0.769,9159.14,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,4.0,18,Lance STROLL,STR,Aston Martin,58.0,3.082,9161.453,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,5.0,11,Sergio PEREZ,PER,Red Bull Racing,58.0,3.32,9161.691,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,6.0,4,Lando NORRIS,NOR,McLaren,58.0,3.701,9162.072,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,7.0,27,Nico HULKENBERG,HUL,Haas F1 Team,58.0,4.939,9163.31,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,8.0,81,Oscar PIASTRI,PIA,McLaren,58.0,5.382,9163.753,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,9.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,58.0,5.713,9164.084,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,10.0,22,Yuki TSUNODA,TSU,AlphaTauri,58.0,6.052,9164.423,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,11.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,58.0,6.513,9164.884,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,12.0,55,Carlos SAINZ,SAI,Ferrari,58.0,6.594,9164.965,False,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,13.0,10,Pierre GASLY,GAS,Alpine,56.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,14.0,31,Esteban OCON,OCO,Alpine,56.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,15.0,21,Nyck DE VRIES,DEV,AlphaTauri,56.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,16.0,2,Logan SARGEANT,SAR,Williams,56.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,17.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,52.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,,63,George RUSSELL,RUS,Mercedes,17.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,,23,Alexander ALBON,ALB,Williams,6.0,,,True,False,False,1143,7787
+2023,Australian Grand Prix,2023-04-02,Melbourne,Australia,,16,Charles LECLERC,LEC,Ferrari,0.0,,,True,False,False,1143,7787
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,1.0,11,Sergio PEREZ,PER,Red Bull Racing,17.0,0,1997.667,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,2.0,16,Charles LECLERC,LEC,Ferrari,17.0,4.463,2002.13,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,3.0,1,Max VERSTAPPEN,VER,Red Bull Racing,17.0,5.065,2002.732,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,4.0,63,George RUSSELL,RUS,Mercedes,17.0,8.532,2006.199,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,5.0,55,Carlos SAINZ,SAI,Ferrari,17.0,10.388,2008.055,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,6.0,14,Fernando ALONSO,ALO,Aston Martin,17.0,11.613,2009.28,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,7.0,44,Lewis HAMILTON,HAM,Mercedes,17.0,16.503,2014.17,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,8.0,18,Lance STROLL,STR,Aston Martin,17.0,18.417,2016.084,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,9.0,23,Alexander ALBON,ALB,Williams,17.0,21.757,2019.424,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,10.0,81,Oscar PIASTRI,PIA,McLaren,17.0,22.851,2020.518,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,11.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,17.0,27.99,2025.657,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,12.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,17.0,34.602,2032.269,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,13.0,10,Pierre GASLY,GAS,Alpine,17.0,36.918,2034.585,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,14.0,21,Nyck DE VRIES,DEV,AlphaTauri,17.0,41.626,2039.293,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,15.0,27,Nico HULKENBERG,HUL,Haas F1 Team,17.0,48.587,2046.254,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,16.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,17.0,49.917,2047.584,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,17.0,4,Lando NORRIS,NOR,McLaren,17.0,51.104,2048.771,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,18.0,31,Esteban OCON,OCO,Alpine,17.0,60.621,2058.288,False,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-29,Baku,Azerbaijan,,22,Yuki TSUNODA,TSU,AlphaTauri,2.0,,,True,False,False,1207,9069
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,1.0,11,Sergio PEREZ,PER,Red Bull Racing,51.0,0,5562.436,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,2.0,1,Max VERSTAPPEN,VER,Red Bull Racing,51.0,2.137,5564.573,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,3.0,16,Charles LECLERC,LEC,Ferrari,51.0,21.217,5583.653,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,4.0,14,Fernando ALONSO,ALO,Aston Martin,51.0,22.024,5584.46,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,5.0,55,Carlos SAINZ,SAI,Ferrari,51.0,45.491,5607.927,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,6.0,44,Lewis HAMILTON,HAM,Mercedes,51.0,46.145,5608.581,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,7.0,18,Lance STROLL,STR,Aston Martin,51.0,51.617,5614.053,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,8.0,63,George RUSSELL,RUS,Mercedes,51.0,74.24,5636.676,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,9.0,4,Lando NORRIS,NOR,McLaren,51.0,80.376,5642.812,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,10.0,22,Yuki TSUNODA,TSU,AlphaTauri,51.0,83.862,5646.298,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,11.0,81,Oscar PIASTRI,PIA,McLaren,51.0,86.501,5648.937,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,12.0,23,Alexander ALBON,ALB,Williams,51.0,88.623,5651.059,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,13.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,51.0,89.729,5652.165,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,14.0,10,Pierre GASLY,GAS,Alpine,51.0,91.332,5653.768,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,15.0,31,Esteban OCON,OCO,Alpine,51.0,97.794,5660.23,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,16.0,2,Logan SARGEANT,SAR,Williams,51.0,100.943,5663.379,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,17.0,27,Nico HULKENBERG,HUL,Haas F1 Team,50.0,+1 LAP,,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,18.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,50.0,+1 LAP,,False,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,,24,ZHOU Guanyu,ZHO,Alfa Romeo,36.0,,,True,False,False,1207,9070
+2023,Azerbaijan Grand Prix,2023-04-30,Baku,Azerbaijan,,21,Nyck DE VRIES,DEV,AlphaTauri,9.0,,,True,False,False,1207,9070
+2023,Miami Grand Prix,2023-05-07,Miami,United States,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,57.0,0,5258.241,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,2.0,11,Sergio PEREZ,PER,Red Bull Racing,57.0,5.384,5263.625,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,3.0,14,Fernando ALONSO,ALO,Aston Martin,57.0,26.305,5284.546,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,4.0,63,George RUSSELL,RUS,Mercedes,57.0,33.229,5291.47,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,5.0,55,Carlos SAINZ,SAI,Ferrari,57.0,42.511,5300.752,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,6.0,44,Lewis HAMILTON,HAM,Mercedes,57.0,51.249,5309.49,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,7.0,16,Charles LECLERC,LEC,Ferrari,57.0,52.988,5311.229,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,8.0,10,Pierre GASLY,GAS,Alpine,57.0,55.67,5313.911,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,9.0,31,Esteban OCON,OCO,Alpine,57.0,58.123,5316.364,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,10.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,57.0,62.945,5321.186,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,11.0,22,Yuki TSUNODA,TSU,AlphaTauri,57.0,64.309,5322.55,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,12.0,18,Lance STROLL,STR,Aston Martin,57.0,64.754,5322.995,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,13.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,57.0,71.637,5329.878,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,14.0,23,Alexander ALBON,ALB,Williams,57.0,72.861,5331.102,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,15.0,27,Nico HULKENBERG,HUL,Haas F1 Team,57.0,74.95,5333.191,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,16.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,57.0,78.44,5336.681,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,17.0,4,Lando NORRIS,NOR,McLaren,57.0,87.717,5345.958,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,18.0,21,Nyck DE VRIES,DEV,AlphaTauri,57.0,88.949,5347.19,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,19.0,81,Oscar PIASTRI,PIA,McLaren,56.0,+1 LAP,,False,False,False,1208,9078
+2023,Miami Grand Prix,2023-05-07,Miami,United States,20.0,2,Logan SARGEANT,SAR,Williams,56.0,+1 LAP,,False,False,False,1208,9078
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,78.0,0,6531.98,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,2.0,14,Fernando ALONSO,ALO,Aston Martin,78.0,27.921,6559.901,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,3.0,31,Esteban OCON,OCO,Alpine,78.0,36.99,6568.97,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,4.0,44,Lewis HAMILTON,HAM,Mercedes,78.0,39.062,6571.042,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,5.0,63,George RUSSELL,RUS,Mercedes,78.0,56.284,6588.264,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,6.0,16,Charles LECLERC,LEC,Ferrari,78.0,61.89,6593.87,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,7.0,10,Pierre GASLY,GAS,Alpine,78.0,62.362,6594.342,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,8.0,55,Carlos SAINZ,SAI,Ferrari,78.0,63.391,6595.371,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,9.0,4,Lando NORRIS,NOR,McLaren,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,10.0,81,Oscar PIASTRI,PIA,McLaren,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,11.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,12.0,21,Nyck DE VRIES,DEV,AlphaTauri,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,13.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,14.0,23,Alexander ALBON,ALB,Williams,77.0,+1 LAP,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,15.0,22,Yuki TSUNODA,TSU,AlphaTauri,76.0,+2 LAPS,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,16.0,11,Sergio PEREZ,PER,Red Bull Racing,76.0,+2 LAPS,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,17.0,27,Nico HULKENBERG,HUL,Haas F1 Team,76.0,+2 LAPS,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,18.0,2,Logan SARGEANT,SAR,Williams,76.0,+2 LAPS,,False,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,19.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,70.0,,,True,False,False,1210,9094
+2023,Monaco Grand Prix,2023-05-28,Monte Carlo,Monaco,,18,Lance STROLL,STR,Aston Martin,53.0,,,True,False,False,1210,9094
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,66.0,0,5277.94,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,2.0,44,Lewis HAMILTON,HAM,Mercedes,66.0,24.09,5302.03,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,3.0,63,George RUSSELL,RUS,Mercedes,66.0,32.389,5310.329,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,4.0,11,Sergio PEREZ,PER,Red Bull Racing,66.0,35.812,5313.752,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,5.0,55,Carlos SAINZ,SAI,Ferrari,66.0,45.698,5323.638,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,6.0,18,Lance STROLL,STR,Aston Martin,66.0,63.32,5341.26,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,7.0,14,Fernando ALONSO,ALO,Aston Martin,66.0,64.127,5342.067,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,8.0,31,Esteban OCON,OCO,Alpine,66.0,69.242,5347.182,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,9.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,66.0,71.878,5349.818,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,10.0,10,Pierre GASLY,GAS,Alpine,66.0,73.53,5351.47,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,11.0,16,Charles LECLERC,LEC,Ferrari,66.0,74.419,5352.359,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,12.0,22,Yuki TSUNODA,TSU,AlphaTauri,66.0,75.416,5353.356,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,13.0,81,Oscar PIASTRI,PIA,McLaren,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,14.0,21,Nyck DE VRIES,DEV,AlphaTauri,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,15.0,27,Nico HULKENBERG,HUL,Haas F1 Team,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,16.0,23,Alexander ALBON,ALB,Williams,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,17.0,4,Lando NORRIS,NOR,McLaren,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,18.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,19.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Spanish Grand Prix,2023-06-04,Catalunya,Spain,20.0,2,Logan SARGEANT,SAR,Williams,65.0,+1 LAP,,False,False,False,1211,9102
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,70.0,0,5638.348,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,2.0,14,Fernando ALONSO,ALO,Aston Martin,70.0,9.57,5647.918,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,3.0,44,Lewis HAMILTON,HAM,Mercedes,70.0,14.168,5652.516,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,4.0,16,Charles LECLERC,LEC,Ferrari,70.0,18.648,5656.996,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,5.0,55,Carlos SAINZ,SAI,Ferrari,70.0,21.54,5659.888,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,6.0,11,Sergio PEREZ,PER,Red Bull Racing,70.0,51.028,5689.376,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,7.0,23,Alexander ALBON,ALB,Williams,70.0,60.813,5699.161,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,8.0,31,Esteban OCON,OCO,Alpine,70.0,61.692,5700.04,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,9.0,18,Lance STROLL,STR,Aston Martin,70.0,64.402,5702.75,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,10.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,70.0,64.432,5702.78,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,11.0,81,Oscar PIASTRI,PIA,McLaren,70.0,65.101,5703.449,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,12.0,10,Pierre GASLY,GAS,Alpine,70.0,65.249,5703.597,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,13.0,4,Lando NORRIS,NOR,McLaren,70.0,68.363,5706.711,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,14.0,22,Yuki TSUNODA,TSU,AlphaTauri,70.0,73.423,5711.771,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,15.0,27,Nico HULKENBERG,HUL,Haas F1 Team,69.0,+1 LAP,,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,16.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,69.0,+1 LAP,,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,17.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,69.0,+1 LAP,,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,18.0,21,Nyck DE VRIES,DEV,AlphaTauri,69.0,+1 LAP,,False,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,,63,George RUSSELL,RUS,Mercedes,53.0,,,True,False,False,1212,9110
+2023,Canadian Grand Prix,2023-06-18,Montreal,Canada,,2,Logan SARGEANT,SAR,Williams,6.0,,,True,False,False,1212,9110
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,24.0,0,1826.73,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,2.0,11,Sergio PEREZ,PER,Red Bull Racing,24.0,21.048,1847.778,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,3.0,55,Carlos SAINZ,SAI,Ferrari,24.0,23.088,1849.818,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,4.0,18,Lance STROLL,STR,Aston Martin,24.0,29.703,1856.433,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,5.0,14,Fernando ALONSO,ALO,Aston Martin,24.0,30.109,1856.839,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,6.0,27,Nico HULKENBERG,HUL,Haas F1 Team,24.0,31.297,1858.027,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,7.0,31,Esteban OCON,OCO,Alpine,24.0,36.602,1863.332,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,8.0,63,George RUSSELL,RUS,Mercedes,24.0,36.611,1863.341,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,9.0,4,Lando NORRIS,NOR,McLaren,24.0,38.608,1865.338,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,10.0,44,Lewis HAMILTON,HAM,Mercedes,24.0,46.375,1873.105,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,11.0,81,Oscar PIASTRI,PIA,McLaren,24.0,49.807,1876.537,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,12.0,16,Charles LECLERC,LEC,Ferrari,24.0,50.789,1877.519,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,13.0,23,Alexander ALBON,ALB,Williams,24.0,52.848,1879.578,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,14.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,24.0,56.593,1883.323,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,15.0,10,Pierre GASLY,GAS,Alpine,24.0,57.652,1884.382,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,16.0,22,Yuki TSUNODA,TSU,AlphaTauri,24.0,64.822,1891.552,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,17.0,21,Nyck DE VRIES,DEV,AlphaTauri,24.0,65.617,1892.347,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,18.0,2,Logan SARGEANT,SAR,Williams,24.0,66.059,1892.789,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,19.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,24.0,70.825,1897.555,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-01,Spielberg,Austria,20.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,24.0,76.435,1903.165,False,False,False,1213,9117
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,71.0,0,5133.607,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,2.0,16,Charles LECLERC,LEC,Ferrari,71.0,5.155,5138.762,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,3.0,11,Sergio PEREZ,PER,Red Bull Racing,71.0,17.188,5150.795,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,4.0,4,Lando NORRIS,NOR,McLaren,71.0,26.327,5159.934,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,5.0,14,Fernando ALONSO,ALO,Aston Martin,71.0,30.317,5163.924,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,6.0,55,Carlos SAINZ,SAI,Ferrari,71.0,31.377,5164.984,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,7.0,63,George RUSSELL,RUS,Mercedes,71.0,48.403,5182.01,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,8.0,44,Lewis HAMILTON,HAM,Mercedes,71.0,49.196,5182.803,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,9.0,18,Lance STROLL,STR,Aston Martin,71.0,59.043,5192.65,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,10.0,10,Pierre GASLY,GAS,Alpine,71.0,67.667,5201.274,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,11.0,23,Alexander ALBON,ALB,Williams,71.0,79.767,5213.374,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,12.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,13.0,2,Logan SARGEANT,SAR,Williams,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,14.0,31,Esteban OCON,OCO,Alpine,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,15.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,16.0,81,Oscar PIASTRI,PIA,McLaren,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,17.0,21,Nyck DE VRIES,DEV,AlphaTauri,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,18.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,19.0,22,Yuki TSUNODA,TSU,AlphaTauri,70.0,+1 LAP,,False,False,False,1213,9118
+2023,Austrian Grand Prix,2023-07-02,Spielberg,Austria,,27,Nico HULKENBERG,HUL,Haas F1 Team,12.0,,,True,False,False,1213,9118
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,52.0,0,5116.938,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,2.0,4,Lando NORRIS,NOR,McLaren,52.0,3.798,5120.736,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,3.0,44,Lewis HAMILTON,HAM,Mercedes,52.0,6.783,5123.721,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,4.0,81,Oscar PIASTRI,PIA,McLaren,52.0,7.776,5124.714,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,5.0,63,George RUSSELL,RUS,Mercedes,52.0,11.206,5128.144,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,6.0,11,Sergio PEREZ,PER,Red Bull Racing,52.0,12.882,5129.82,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,7.0,14,Fernando ALONSO,ALO,Aston Martin,52.0,17.193,5134.131,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,8.0,23,Alexander ALBON,ALB,Williams,52.0,17.878,5134.816,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,9.0,16,Charles LECLERC,LEC,Ferrari,52.0,18.689,5135.627,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,10.0,55,Carlos SAINZ,SAI,Ferrari,52.0,19.448,5136.386,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,11.0,2,Logan SARGEANT,SAR,Williams,52.0,23.632,5140.57,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,12.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,52.0,25.83,5142.768,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,13.0,27,Nico HULKENBERG,HUL,Haas F1 Team,52.0,26.663,5143.601,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,14.0,18,Lance STROLL,STR,Aston Martin,52.0,27.483,5144.421,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,15.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,52.0,29.82,5146.758,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,16.0,22,Yuki TSUNODA,TSU,AlphaTauri,52.0,31.225,5148.163,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,17.0,21,Nyck DE VRIES,DEV,AlphaTauri,52.0,33.128,5150.066,False,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,18.0,10,Pierre GASLY,GAS,Alpine,46.0,,,True,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,31.0,,,True,False,False,1214,9126
+2023,British Grand Prix,2023-07-09,Silverstone,United Kingdom,,31,Esteban OCON,OCO,Alpine,9.0,,,True,False,False,1214,9126
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,70.0,0,5888.634,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,2.0,4,Lando NORRIS,NOR,McLaren,70.0,33.731,5922.365,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,3.0,11,Sergio PEREZ,PER,Red Bull Racing,70.0,37.603,5926.237,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,4.0,44,Lewis HAMILTON,HAM,Mercedes,70.0,39.134,5927.768,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,5.0,81,Oscar PIASTRI,PIA,McLaren,70.0,62.572,5951.206,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,6.0,63,George RUSSELL,RUS,Mercedes,70.0,65.825,5954.459,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,7.0,16,Charles LECLERC,LEC,Ferrari,70.0,70.317,5958.951,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,8.0,55,Carlos SAINZ,SAI,Ferrari,70.0,71.073,5959.707,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,9.0,14,Fernando ALONSO,ALO,Aston Martin,70.0,75.709,5964.343,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,10.0,18,Lance STROLL,STR,Aston Martin,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,11.0,23,Alexander ALBON,ALB,Williams,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,12.0,77,Valtteri BOTTAS,BOT,Alfa Romeo,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,13.0,3,Daniel RICCIARDO,RIC,AlphaTauri,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,14.0,27,Nico HULKENBERG,HUL,Haas F1 Team,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,15.0,22,Yuki TSUNODA,TSU,AlphaTauri,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,16.0,24,ZHOU Guanyu,ZHO,Alfa Romeo,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,17.0,20,Kevin MAGNUSSEN,MAG,Haas F1 Team,69.0,+1 LAP,,False,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,18.0,2,Logan SARGEANT,SAR,Williams,67.0,,,True,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,,31,Esteban OCON,OCO,Alpine,2.0,,,True,False,False,1215,9133
+2023,Hungarian Grand Prix,2023-07-23,Hungaroring,Hungary,,10,Pierre GASLY,GAS,Alpine,1.0,,,True,False,False,1215,9133
+2025,Melbourne,2025-03-16,Melbourne,Australia,1.0,4,Lando NORRIS,NOR,McLaren,57.0,0,6126.304,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,2.0,1,Max VERSTAPPEN,VER,Red Bull Racing,57.0,0.895,6127.199,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,3.0,63,George RUSSELL,RUS,Mercedes,57.0,8.481,6134.785,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,4.0,12,Kimi ANTONELLI,ANT,Mercedes,57.0,10.135,6136.439,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,5.0,23,Alexander ALBON,ALB,Williams,57.0,12.773,6139.077,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,6.0,18,Lance STROLL,STR,Aston Martin,57.0,17.413,6143.717,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,7.0,27,Nico HULKENBERG,HUL,Kick Sauber,57.0,18.423,6144.727,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,8.0,16,Charles LECLERC,LEC,Ferrari,57.0,19.826,6146.13,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,9.0,81,Oscar PIASTRI,PIA,McLaren,57.0,20.448,6146.752,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,10.0,44,Lewis HAMILTON,HAM,Ferrari,57.0,22.473,6148.777,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,11.0,10,Pierre GASLY,GAS,Alpine,57.0,26.502,6152.806,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,12.0,22,Yuki TSUNODA,TSU,Racing Bulls,57.0,29.884,6156.188,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,13.0,31,Esteban OCON,OCO,Haas F1 Team,57.0,33.161,6159.465,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,14.0,87,Oliver BEARMAN,BEA,Haas F1 Team,57.0,40.351,6166.655,False,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,30,Liam LAWSON,LAW,Red Bull Racing,46.0,,,True,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,5,Gabriel BORTOLETO,BOR,Kick Sauber,45.0,,,True,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,14,Fernando ALONSO,ALO,Aston Martin,32.0,,,True,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,55,Carlos SAINZ,SAI,Williams,0.0,,,True,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,7,Jack DOOHAN,DOO,Alpine,0.0,,,True,False,False,1254,9693
+2025,Melbourne,2025-03-16,Melbourne,Australia,,6,Isack HADJAR,HAD,Racing Bulls,0.0,,,False,True,False,1254,9693
+2025,Shanghai,2025-03-22,Shanghai,China,1.0,44,Lewis HAMILTON,HAM,Ferrari,19.0,0,1839.965,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,2.0,81,Oscar PIASTRI,PIA,McLaren,19.0,6.889,1846.854,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,3.0,1,Max VERSTAPPEN,VER,Red Bull Racing,19.0,9.804,1849.769,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,4.0,63,George RUSSELL,RUS,Mercedes,19.0,11.592,1851.557,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,5.0,16,Charles LECLERC,LEC,Ferrari,19.0,12.19,1852.155,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,6.0,22,Yuki TSUNODA,TSU,Racing Bulls,19.0,22.288,1862.253,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,7.0,12,Kimi ANTONELLI,ANT,Mercedes,19.0,23.038,1863.003,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,8.0,4,Lando NORRIS,NOR,McLaren,19.0,23.471,1863.436,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,9.0,18,Lance STROLL,STR,Aston Martin,19.0,24.916,1864.881,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,10.0,14,Fernando ALONSO,ALO,Aston Martin,19.0,38.218,1878.183,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,11.0,23,Alexander ALBON,ALB,Williams,19.0,39.292,1879.257,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,12.0,10,Pierre GASLY,GAS,Alpine,19.0,39.649,1879.614,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,13.0,6,Isack HADJAR,HAD,Racing Bulls,19.0,42.4,1882.365,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,14.0,30,Liam LAWSON,LAW,Red Bull Racing,19.0,44.904,1884.869,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,15.0,87,Oliver BEARMAN,BEA,Haas F1 Team,19.0,45.649,1885.614,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,16.0,31,Esteban OCON,OCO,Haas F1 Team,19.0,46.182,1886.147,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,17.0,55,Carlos SAINZ,SAI,Williams,19.0,51.376,1891.341,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,18.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,19.0,53.94,1893.905,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,19.0,27,Nico HULKENBERG,HUL,Kick Sauber,19.0,56.682,1896.647,False,False,False,1255,9993
+2025,Shanghai,2025-03-22,Shanghai,China,20.0,7,Jack DOOHAN,DOO,Alpine,19.0,70.212,1910.177,False,False,False,1255,9993
+2025,Shanghai,2025-03-23,Shanghai,China,1.0,81,Oscar PIASTRI,PIA,McLaren,56.0,0,5455.026,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,2.0,4,Lando NORRIS,NOR,McLaren,56.0,9.748,5464.774,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,3.0,63,George RUSSELL,RUS,Mercedes,56.0,11.097,5466.123,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,4.0,1,Max VERSTAPPEN,VER,Red Bull Racing,56.0,16.656,5471.682,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,5.0,31,Esteban OCON,OCO,Haas F1 Team,56.0,49.969,5504.995,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,6.0,12,Kimi ANTONELLI,ANT,Mercedes,56.0,53.748,5508.774,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,7.0,23,Alexander ALBON,ALB,Williams,56.0,56.321,5511.347,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,8.0,87,Oliver BEARMAN,BEA,Haas F1 Team,56.0,61.303,5516.329,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,9.0,18,Lance STROLL,STR,Aston Martin,56.0,70.204,5525.23,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,10.0,55,Carlos SAINZ,SAI,Williams,56.0,76.387,5531.413,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,11.0,6,Isack HADJAR,HAD,Racing Bulls,56.0,78.875,5533.901,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,12.0,30,Liam LAWSON,LAW,Red Bull Racing,56.0,81.147,5536.173,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,13.0,7,Jack DOOHAN,DOO,Alpine,56.0,88.401,5543.427,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,14.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,55.0,+1 LAP,,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,15.0,27,Nico HULKENBERG,HUL,Kick Sauber,55.0,+1 LAP,,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,16.0,22,Yuki TSUNODA,TSU,Racing Bulls,55.0,+1 LAP,,False,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,,14,Fernando ALONSO,ALO,Aston Martin,4.0,,,True,False,False,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,,16,Charles LECLERC,LEC,Ferrari,,,,False,False,True,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,,44,Lewis HAMILTON,HAM,Ferrari,,,,False,False,True,1255,9998
+2025,Shanghai,2025-03-23,Shanghai,China,,10,Pierre GASLY,GAS,Alpine,,,,False,False,True,1255,9998
+2025,Suzuka,2025-04-06,Suzuka,Japan,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,53.0,0,4926.983,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,2.0,4,Lando NORRIS,NOR,McLaren,53.0,1.423,4928.406,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,3.0,81,Oscar PIASTRI,PIA,McLaren,53.0,2.129,4929.112,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,4.0,16,Charles LECLERC,LEC,Ferrari,53.0,16.097,4943.08,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,5.0,63,George RUSSELL,RUS,Mercedes,53.0,17.362,4944.345,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,6.0,12,Kimi ANTONELLI,ANT,Mercedes,53.0,18.671,4945.654,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,7.0,44,Lewis HAMILTON,HAM,Ferrari,53.0,29.182,4956.165,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,8.0,6,Isack HADJAR,HAD,Racing Bulls,53.0,37.134,4964.117,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,9.0,23,Alexander ALBON,ALB,Williams,53.0,40.367,4967.35,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,10.0,87,Oliver BEARMAN,BEA,Haas F1 Team,53.0,54.529,4981.512,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,11.0,14,Fernando ALONSO,ALO,Aston Martin,53.0,57.333,4984.316,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,12.0,22,Yuki TSUNODA,TSU,Red Bull Racing,53.0,58.401,4985.384,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,13.0,10,Pierre GASLY,GAS,Alpine,53.0,62.122,4989.105,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,14.0,55,Carlos SAINZ,SAI,Williams,53.0,74.129,5001.112,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,15.0,7,Jack DOOHAN,DOO,Alpine,53.0,81.314,5008.297,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,16.0,27,Nico HULKENBERG,HUL,Kick Sauber,53.0,81.957,5008.94,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,17.0,30,Liam LAWSON,LAW,Racing Bulls,53.0,82.734,5009.717,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,18.0,31,Esteban OCON,OCO,Haas F1 Team,53.0,83.438,5010.421,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,19.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,53.0,83.897,5010.88,False,False,False,1256,10006
+2025,Suzuka,2025-04-06,Suzuka,Japan,20.0,18,Lance STROLL,STR,Aston Martin,52.0,+1 LAP,,False,False,False,1256,10006
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,1.0,81,Oscar PIASTRI,PIA,McLaren,57.0,0,5739.435,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,2.0,63,George RUSSELL,RUS,Mercedes,57.0,15.499,5754.934,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,3.0,4,Lando NORRIS,NOR,McLaren,57.0,16.273,5755.708,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,4.0,16,Charles LECLERC,LEC,Ferrari,57.0,19.679,5759.114,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,5.0,44,Lewis HAMILTON,HAM,Ferrari,57.0,27.993,5767.428,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,6.0,1,Max VERSTAPPEN,VER,Red Bull Racing,57.0,34.395,5773.83,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,7.0,10,Pierre GASLY,GAS,Alpine,57.0,36.002,5775.437,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,8.0,31,Esteban OCON,OCO,Haas F1 Team,57.0,44.244,5783.679,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,9.0,22,Yuki TSUNODA,TSU,Red Bull Racing,57.0,45.061,5784.496,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,10.0,87,Oliver BEARMAN,BEA,Haas F1 Team,57.0,47.594,5787.029,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,11.0,12,Kimi ANTONELLI,ANT,Mercedes,57.0,48.016,5787.451,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,12.0,23,Alexander ALBON,ALB,Williams,57.0,48.839,5788.274,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,13.0,6,Isack HADJAR,HAD,Racing Bulls,57.0,56.314,5795.749,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,14.0,7,Jack DOOHAN,DOO,Alpine,57.0,57.806,5797.241,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,15.0,14,Fernando ALONSO,ALO,Aston Martin,57.0,60.34,5799.775,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,16.0,30,Liam LAWSON,LAW,Racing Bulls,57.0,64.435,5803.87,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,17.0,18,Lance STROLL,STR,Aston Martin,57.0,65.489,5804.924,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,18.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,57.0,66.872,5806.307,False,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,,55,Carlos SAINZ,SAI,Williams,45.0,,,True,False,False,1257,10014
+2025,Sakhir,2025-04-13,Sakhir,Bahrain,,27,Nico HULKENBERG,HUL,Kick Sauber,,,,False,False,True,1257,10014
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,1.0,81,Oscar PIASTRI,PIA,McLaren,50.0,0,4866.758,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,2.0,1,Max VERSTAPPEN,VER,Red Bull Racing,50.0,2.843,4869.601,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,3.0,16,Charles LECLERC,LEC,Ferrari,50.0,8.104,4874.862,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,4.0,4,Lando NORRIS,NOR,McLaren,50.0,9.196,4875.954,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,5.0,63,George RUSSELL,RUS,Mercedes,50.0,27.236,4893.994,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,6.0,12,Kimi ANTONELLI,ANT,Mercedes,50.0,34.688,4901.446,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,7.0,44,Lewis HAMILTON,HAM,Ferrari,50.0,39.073,4905.831,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,8.0,55,Carlos SAINZ,SAI,Williams,50.0,64.63,4931.388,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,9.0,23,Alexander ALBON,ALB,Williams,50.0,66.515,4933.273,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,10.0,6,Isack HADJAR,HAD,Racing Bulls,50.0,67.091,4933.849,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,11.0,14,Fernando ALONSO,ALO,Aston Martin,50.0,75.917,4942.675,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,12.0,30,Liam LAWSON,LAW,Racing Bulls,50.0,78.451,4945.209,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,13.0,87,Oliver BEARMAN,BEA,Haas F1 Team,50.0,79.194,4945.952,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,14.0,31,Esteban OCON,OCO,Haas F1 Team,50.0,99.723,4966.481,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,15.0,27,Nico HULKENBERG,HUL,Kick Sauber,49.0,+1 LAP,,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,16.0,18,Lance STROLL,STR,Aston Martin,49.0,+1 LAP,,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,17.0,7,Jack DOOHAN,DOO,Alpine,49.0,+1 LAP,,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,18.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,49.0,+1 LAP,,False,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,,22,Yuki TSUNODA,TSU,Red Bull Racing,1.0,,,True,False,False,1258,10022
+2025,Jeddah,2025-04-20,Jeddah,Saudi Arabia,,10,Pierre GASLY,GAS,Alpine,0.0,,,True,False,False,1258,10022
+2025,Miami Gardens,2025-05-03,Miami,United States,1.0,4,Lando NORRIS,NOR,McLaren,18.0,0,2197.647,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,2.0,81,Oscar PIASTRI,PIA,McLaren,18.0,0.672,2198.319,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,3.0,44,Lewis HAMILTON,HAM,Ferrari,18.0,1.073,2198.72,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,4.0,63,George RUSSELL,RUS,Mercedes,18.0,3.127,2200.774,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,5.0,18,Lance STROLL,STR,Aston Martin,18.0,3.412,2201.059,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,6.0,22,Yuki TSUNODA,TSU,Red Bull Racing,18.0,5.153,2202.8,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,7.0,12,Kimi ANTONELLI,ANT,Mercedes,18.0,5.635,2203.282,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,8.0,10,Pierre GASLY,GAS,Alpine,18.0,5.973,2203.62,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,9.0,27,Nico HULKENBERG,HUL,Kick Sauber,18.0,6.153,2203.8,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,10.0,6,Isack HADJAR,HAD,Racing Bulls,18.0,7.502,2205.149,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,11.0,23,Alexander ALBON,ALB,Williams,18.0,7.522,2205.169,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,12.0,31,Esteban OCON,OCO,Haas F1 Team,18.0,8.998,2206.645,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,13.0,30,Liam LAWSON,LAW,Racing Bulls,18.0,9.024,2206.671,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,14.0,87,Oliver BEARMAN,BEA,Haas F1 Team,18.0,9.218,2206.865,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,15.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,18.0,9.675,2207.322,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,16.0,7,Jack DOOHAN,DOO,Alpine,18.0,9.909,2207.556,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,17.0,1,Max VERSTAPPEN,VER,Red Bull Racing,18.0,12.059,2209.706,False,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,,14,Fernando ALONSO,ALO,Aston Martin,13.0,,,True,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,,55,Carlos SAINZ,SAI,Williams,12.0,,,True,False,False,1259,10028
+2025,Miami Gardens,2025-05-03,Miami,United States,,16,Charles LECLERC,LEC,Ferrari,0.0,,,False,True,False,1259,10028
+2025,Miami Gardens,2025-05-04,Miami,United States,1.0,81,Oscar PIASTRI,PIA,McLaren,57.0,0,5331.587,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,2.0,4,Lando NORRIS,NOR,McLaren,57.0,4.63,5336.217,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,3.0,63,George RUSSELL,RUS,Mercedes,57.0,37.644,5369.231,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,4.0,1,Max VERSTAPPEN,VER,Red Bull Racing,57.0,39.956,5371.543,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,5.0,23,Alexander ALBON,ALB,Williams,57.0,48.067,5379.654,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,6.0,12,Kimi ANTONELLI,ANT,Mercedes,57.0,55.502,5387.089,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,7.0,16,Charles LECLERC,LEC,Ferrari,57.0,57.036,5388.623,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,8.0,44,Lewis HAMILTON,HAM,Ferrari,57.0,60.186,5391.773,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,9.0,55,Carlos SAINZ,SAI,Williams,57.0,60.577,5392.164,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,10.0,22,Yuki TSUNODA,TSU,Red Bull Racing,57.0,74.434,5406.021,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,11.0,6,Isack HADJAR,HAD,Racing Bulls,57.0,74.602,5406.189,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,12.0,31,Esteban OCON,OCO,Haas F1 Team,57.0,82.006,5413.593,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,13.0,10,Pierre GASLY,GAS,Alpine,57.0,90.445,5422.032,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,14.0,27,Nico HULKENBERG,HUL,Kick Sauber,56.0,+1 LAP,,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,15.0,14,Fernando ALONSO,ALO,Aston Martin,56.0,+1 LAP,,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,16.0,18,Lance STROLL,STR,Aston Martin,56.0,+1 LAP,,False,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,,30,Liam LAWSON,LAW,Racing Bulls,36.0,,,True,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,,5,Gabriel BORTOLETO,BOR,Kick Sauber,30.0,,,True,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,,87,Oliver BEARMAN,BEA,Haas F1 Team,27.0,,,True,False,False,1259,10033
+2025,Miami Gardens,2025-05-04,Miami,United States,,7,Jack DOOHAN,DOO,Alpine,0.0,,,True,False,False,1259,10033
+2025,Imola,2025-05-18,Imola,Italy,1.0,1,Max VERSTAPPEN,VER,Red Bull Racing,63.0,0,5493.199,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,2.0,4,Lando NORRIS,NOR,McLaren,63.0,6.109,5499.308,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,3.0,81,Oscar PIASTRI,PIA,McLaren,63.0,12.956,5506.155,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,4.0,44,Lewis HAMILTON,HAM,Ferrari,63.0,14.356,5507.555,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,5.0,23,Alexander ALBON,ALB,Williams,63.0,17.945,5511.144,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,6.0,16,Charles LECLERC,LEC,Ferrari,63.0,20.774,5513.973,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,7.0,63,George RUSSELL,RUS,Mercedes,63.0,22.034,5515.233,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,8.0,55,Carlos SAINZ,SAI,Williams,63.0,22.898,5516.097,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,9.0,6,Isack HADJAR,HAD,Racing Bulls,63.0,23.586,5516.785,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,10.0,22,Yuki TSUNODA,TSU,Red Bull Racing,63.0,26.446,5519.645,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,11.0,14,Fernando ALONSO,ALO,Aston Martin,63.0,27.25,5520.449,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,12.0,27,Nico HULKENBERG,HUL,Kick Sauber,63.0,30.296,5523.495,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,13.0,10,Pierre GASLY,GAS,Alpine,63.0,31.424,5524.623,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,14.0,30,Liam LAWSON,LAW,Racing Bulls,63.0,32.511,5525.71,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,15.0,18,Lance STROLL,STR,Aston Martin,63.0,32.993,5526.192,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,16.0,43,Franco COLAPINTO,COL,Alpine,63.0,33.411,5526.61,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,17.0,87,Oliver BEARMAN,BEA,Haas F1 Team,63.0,33.808,5527.007,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,18.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,63.0,38.572,5531.771,False,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,,12,Kimi ANTONELLI,ANT,Mercedes,44.0,,,True,False,False,1260,9987
+2025,Imola,2025-05-18,Imola,Italy,,31,Esteban OCON,OCO,Haas F1 Team,27.0,,,True,False,False,1260,9987
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,1.0,4,Lando NORRIS,NOR,McLaren,78.0,0,6033.843,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,2.0,16,Charles LECLERC,LEC,Ferrari,78.0,3.131,6036.974,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,3.0,81,Oscar PIASTRI,PIA,McLaren,78.0,3.658,6037.501,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,4.0,1,Max VERSTAPPEN,VER,Red Bull Racing,78.0,20.572,6054.415,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,5.0,44,Lewis HAMILTON,HAM,Ferrari,78.0,51.387,6085.23,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,6.0,6,Isack HADJAR,HAD,Racing Bulls,77.0,+1 LAP,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,7.0,31,Esteban OCON,OCO,Haas F1 Team,77.0,+1 LAP,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,8.0,30,Liam LAWSON,LAW,Racing Bulls,77.0,+1 LAP,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,9.0,23,Alexander ALBON,ALB,Williams,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,10.0,55,Carlos SAINZ,SAI,Williams,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,11.0,63,George RUSSELL,RUS,Mercedes,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,12.0,87,Oliver BEARMAN,BEA,Haas F1 Team,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,13.0,43,Franco COLAPINTO,COL,Alpine,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,14.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,15.0,18,Lance STROLL,STR,Aston Martin,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,16.0,27,Nico HULKENBERG,HUL,Kick Sauber,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,17.0,22,Yuki TSUNODA,TSU,Red Bull Racing,76.0,+2 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,18.0,12,Kimi ANTONELLI,ANT,Mercedes,75.0,+3 LAPS,,False,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,,14,Fernando ALONSO,ALO,Aston Martin,36.0,,,True,False,False,1261,9979
+2025,Monaco,2025-05-25,Monte Carlo,Monaco,,10,Pierre GASLY,GAS,Alpine,7.0,,,True,False,False,1261,9979
+2025,Barcelona,2025-06-01,Catalunya,Spain,1.0,81,Oscar PIASTRI,PIA,McLaren,66.0,0,5577.375,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,2.0,4,Lando NORRIS,NOR,McLaren,66.0,2.471,5579.846,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,3.0,16,Charles LECLERC,LEC,Ferrari,66.0,10.455,5587.83,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,4.0,63,George RUSSELL,RUS,Mercedes,66.0,11.359,5588.734,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,5.0,27,Nico HULKENBERG,HUL,Kick Sauber,66.0,13.648,5591.023,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,6.0,44,Lewis HAMILTON,HAM,Ferrari,66.0,15.508,5592.883,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,7.0,6,Isack HADJAR,HAD,Racing Bulls,66.0,16.022,5593.397,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,8.0,10,Pierre GASLY,GAS,Alpine,66.0,17.882,5595.257,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,9.0,14,Fernando ALONSO,ALO,Aston Martin,66.0,21.564,5598.939,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,10.0,1,Max VERSTAPPEN,VER,Red Bull Racing,66.0,21.826,5599.201,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,11.0,30,Liam LAWSON,LAW,Racing Bulls,66.0,25.532,5602.907,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,12.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,66.0,25.996,5603.371,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,13.0,22,Yuki TSUNODA,TSU,Red Bull Racing,66.0,28.822,5606.197,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,14.0,55,Carlos SAINZ,SAI,Williams,66.0,29.309,5606.684,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,15.0,43,Franco COLAPINTO,COL,Alpine,66.0,31.381,5608.756,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,16.0,31,Esteban OCON,OCO,Haas F1 Team,66.0,32.197,5609.572,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,17.0,87,Oliver BEARMAN,BEA,Haas F1 Team,66.0,37.065,5614.44,False,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,,12,Kimi ANTONELLI,ANT,Mercedes,53.0,,,True,False,False,1262,9971
+2025,Barcelona,2025-06-01,Catalunya,Spain,,23,Alexander ALBON,ALB,Williams,27.0,,,True,False,False,1262,9971
+2025,Montréal,2025-06-15,Montreal,Canada,1.0,63,George RUSSELL,RUS,Mercedes,70.0,0,5512.688,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,2.0,1,Max VERSTAPPEN,VER,Red Bull Racing,70.0,0.228,5512.916,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,3.0,12,Kimi ANTONELLI,ANT,Mercedes,70.0,1.014,5513.702,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,4.0,81,Oscar PIASTRI,PIA,McLaren,70.0,2.109,5514.797,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,5.0,16,Charles LECLERC,LEC,Ferrari,70.0,3.442,5516.13,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,6.0,44,Lewis HAMILTON,HAM,Ferrari,70.0,10.713,5523.401,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,7.0,14,Fernando ALONSO,ALO,Aston Martin,70.0,10.972,5523.66,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,8.0,27,Nico HULKENBERG,HUL,Kick Sauber,70.0,15.364,5528.052,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,9.0,31,Esteban OCON,OCO,Haas F1 Team,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,10.0,55,Carlos SAINZ,SAI,Williams,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,11.0,87,Oliver BEARMAN,BEA,Haas F1 Team,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,12.0,22,Yuki TSUNODA,TSU,Red Bull Racing,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,13.0,43,Franco COLAPINTO,COL,Alpine,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,14.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,15.0,10,Pierre GASLY,GAS,Alpine,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,16.0,6,Isack HADJAR,HAD,Racing Bulls,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,17.0,18,Lance STROLL,STR,Aston Martin,69.0,+1 LAP,,False,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,18.0,4,Lando NORRIS,NOR,McLaren,66.0,,,True,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,,30,Liam LAWSON,LAW,Racing Bulls,53.0,,,True,False,False,1263,9963
+2025,Montréal,2025-06-15,Montreal,Canada,,23,Alexander ALBON,ALB,Williams,46.0,,,True,False,False,1263,9963
+2025,Spielberg,2025-06-29,Spielberg,Austria,1.0,4,Lando NORRIS,NOR,McLaren,70.0,0,5027.693,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,2.0,81,Oscar PIASTRI,PIA,McLaren,70.0,2.695,5030.388,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,3.0,16,Charles LECLERC,LEC,Ferrari,70.0,19.82,5047.513,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,4.0,44,Lewis HAMILTON,HAM,Ferrari,70.0,29.02,5056.713,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,5.0,63,George RUSSELL,RUS,Mercedes,70.0,62.396,5090.089,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,6.0,30,Liam LAWSON,LAW,Racing Bulls,70.0,67.754,5095.447,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,7.0,14,Fernando ALONSO,ALO,Aston Martin,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,8.0,5,Gabriel BORTOLETO,BOR,Kick Sauber,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,9.0,27,Nico HULKENBERG,HUL,Kick Sauber,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,10.0,31,Esteban OCON,OCO,Haas F1 Team,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,11.0,87,Oliver BEARMAN,BEA,Haas F1 Team,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,12.0,6,Isack HADJAR,HAD,Racing Bulls,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,13.0,10,Pierre GASLY,GAS,Alpine,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,14.0,18,Lance STROLL,STR,Aston Martin,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,15.0,43,Franco COLAPINTO,COL,Alpine,69.0,+1 LAP,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,16.0,22,Yuki TSUNODA,TSU,Red Bull Racing,68.0,+2 LAPS,,False,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,,23,Alexander ALBON,ALB,Williams,15.0,,,True,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,,1,Max VERSTAPPEN,VER,Red Bull Racing,0.0,,,True,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,,12,Kimi ANTONELLI,ANT,Mercedes,0.0,,,True,False,False,1264,9955
+2025,Spielberg,2025-06-29,Spielberg,Austria,,55,Carlos SAINZ,SAI,Williams,0.0,,,False,True,False,1264,9955
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,1.0,4,Lando NORRIS,NOR,McLaren,52.0,0,5835.735,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,2.0,81,Oscar PIASTRI,PIA,McLaren,52.0,6.812,5842.547,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,3.0,27,Nico HULKENBERG,HUL,Kick Sauber,52.0,34.742,5870.477,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,4.0,44,Lewis HAMILTON,HAM,Ferrari,52.0,39.812,5875.547,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,5.0,1,Max VERSTAPPEN,VER,Red Bull Racing,52.0,56.781,5892.516,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,6.0,10,Pierre GASLY,GAS,Alpine,52.0,59.857,5895.592,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,7.0,18,Lance STROLL,STR,Aston Martin,52.0,60.603,5896.338,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,8.0,23,Alexander ALBON,ALB,Williams,52.0,64.135,5899.87,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,9.0,14,Fernando ALONSO,ALO,Aston Martin,52.0,65.858,5901.593,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,10.0,63,George RUSSELL,RUS,Mercedes,52.0,70.674,5906.409,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,11.0,87,Oliver BEARMAN,BEA,Haas F1 Team,52.0,72.095,5907.83,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,12.0,55,Carlos SAINZ,SAI,Williams,52.0,76.592,5912.327,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,13.0,31,Esteban OCON,OCO,Haas F1 Team,52.0,77.301,5913.036,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,14.0,16,Charles LECLERC,LEC,Ferrari,52.0,84.477,5920.212,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,15.0,22,Yuki TSUNODA,TSU,Red Bull Racing,51.0,+1 LAP,,False,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,,12,Kimi ANTONELLI,ANT,Mercedes,23.0,,,True,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,,6,Isack HADJAR,HAD,Racing Bulls,17.0,,,True,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,,5,Gabriel BORTOLETO,BOR,Kick Sauber,3.0,,,True,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,,30,Liam LAWSON,LAW,Racing Bulls,0.0,,,True,False,False,1277,9947
+2025,Silverstone,2025-07-06,Silverstone,United Kingdom,,43,Franco COLAPINTO,COL,Alpine,0.0,,,False,True,False,1277,9947

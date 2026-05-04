@@ -28,6 +28,7 @@ import matplotlib.patches as mpatches
 from matplotlib.gridspec import GridSpec
 from matplotlib.colors import to_rgba
 import seaborn as sns
+from pathlib import Path
 
 warnings.filterwarnings("ignore")
 
@@ -35,8 +36,12 @@ warnings.filterwarnings("ignore")
 # CONFIG
 # ─────────────────────────────────────────────────────────────────────────────
 
-CACHE_ROOT = Path(r"c:\Users\luisb\Desktop\MIACD\AVD2026\data\f1_cache\2025")
-OUTPUT_ROOT = Path(r"c:\Users\luisb\Desktop\MIACD\AVD2026\data\f1_processed")
+BASE_DIR = Path(__file__).resolve().parent  # directory of this script
+
+path = BASE_DIR / "data" / "f1_cache" / "2025"
+
+CACHE_ROOT = BASE_DIR / "data" / "f1_cache" / "2025"
+OUTPUT_ROOT = BASE_DIR / "data" / "f1_processed"
 
 # Reduction: keep 1 row every N rows for high-frequency telemetry data
 # car_data & position_data are ~4Hz; sampling every 5 rows → ~0.8Hz (every ~1.25s)
