@@ -2,7 +2,7 @@ from pathlib import Path
 import pickle
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BASE = PROJECT_ROOT / "data" / "cache" / "2023" / "2023-03-05_Bahrain_Grand_Prix" / "2023-03-05_Race"
 
 # car data
@@ -70,7 +70,7 @@ lap_stats["StdDevBelow"] = lap_stats["AvgSpeed"] - lap_stats["StdDev"]
 
 lap_stats = lap_stats.round(2)
 
-output = PROJECT_ROOT / "lap_speed_stats.csv"
+output = PROJECT_ROOT / "data" / "csvs" / "lap_speed_stats.csv"
 lap_stats.to_csv(output, index=False)
 
 print(f"Saved to {output}")

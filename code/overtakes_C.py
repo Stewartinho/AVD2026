@@ -2,7 +2,7 @@ from pathlib import Path
 import pickle
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BASE = PROJECT_ROOT / "data" / "cache" / "2023" / "2023-03-05_Bahrain_Grand_Prix" / "2023-03-05_Race"
 
 # Load data
@@ -108,6 +108,7 @@ df_overtakes = df_overtakes.drop_duplicates(
     subset=["OvertakingDriver", "OvertakenDriver", "FromPosition", "ToPosition"]
 )
 
-df_overtakes.to_csv(PROJECT_ROOT / "overtakes.csv", index=False)
+output = PROJECT_ROOT / "data" / "csvs" / "overtakes.csv"
+df_overtakes.to_csv(output, index=False)
 
-print("Done!")
+print(f"Saved to {output}")

@@ -3,7 +3,7 @@ import pickle
 import pandas as pd
 
 # Paths
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BASE = PROJECT_ROOT / "data" / "cache" / "2023" / "2023-03-05_Bahrain_Grand_Prix" / "2023-03-05_Race"
 
 # Load data
@@ -49,6 +49,7 @@ stints = stints[[
 ]].sort_values(["Driver", "Stint"])
 
 # Save
-stints.to_csv(PROJECT_ROOT / "tyre_stints.csv", index=False)
+output = PROJECT_ROOT / "data" / "csvs" / "tyre_stints.csv"
+stints.to_csv(output, index=False)
 
-print("Done!")
+print(f"Saved to {output}")
