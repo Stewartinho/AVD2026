@@ -1,16 +1,42 @@
 from pathlib import Path
 import pandas as pd
-
 from dash import Dash, html, dcc, dash_table, Input, Output
 import plotly.express as px
+import subprocess
+import sys
+import os
 
 # Paths
 PROJECT_ROOT = Path(__file__).resolve().parent
+CODE_DIR = PROJECT_ROOT / "code"
 
+# Files to exclude
+EXCLUDED_FILES = {
+    "f1_data_pipeline.py",
+    "tyres_Q.py"
+}
+
+# Only run once (prevents Dash debug double-run)
+if os.environ.get("WERKZEUG_RUN_MAIN") == "true":
+    # Run all valid Python files
+    for py_file in CODE_DIR.glob("*.py"):
+        if py_file.name in EXCLUDED_FILES:
+            continue
+
+        print(f"Running: {py_file.name}")
+
+        result = subprocess.run(
+            [sys.executable, str(py_file)],
+            cwd=PROJECT_ROOT
+        )
+
+        if result.returncode != 0:
+            raise RuntimeError(f"Failed while running {py_file.name}")
+    
 # Load data
-lap_stats = pd.read_csv(PROJECT_ROOT / "lap_speed_stats.csv")
-tyres = pd.read_csv(PROJECT_ROOT / "tyre_stints.csv")
-overtakes = pd.read_csv(PROJECT_ROOT / "overtakes.csv")
+lap_stats = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "lap_speed_stats.csv")
+tyres = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "tyre_stints.csv")
+overtakes = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "overtakes.csv")
 
 # Init app
 app = Dash(__name__)
@@ -83,24 +109,75 @@ def lap_speed_page():
     ])
 
 def tyre_page():
+    max_lap = int(tyres["LapEnd"].max())
+
+    compound_colors = {
+        "SOFT": "#FF0000",
+        "MEDIUM": "#FFED01",
+        "HARD": "#E8E8E8",
+        "INTERMEDIATE": "#4EA72E",
+        "WET": "#4D93D9"
+    }
+
     fig = px.bar(
         tyres,
-        x="LapStart",
+        x="StintLength",
         y="DriverName",
         color="Compound",
         orientation="h",
-        title="Tyre Stints"
+        base="LapStart",
+        hover_data=[
+            "LapStart",
+            "LapEnd",
+            "Compound"
+        ],
+        title="Tyre Stints",
+        color_discrete_map=compound_colors
     )
 
-    return html.Div([
-        html.H2("Tyre Strategy"),
-        dcc.Graph(figure=fig),
+    # Bar borders
+    fig.update_traces(
+        marker_line_color="black",
+        marker_line_width=1
+    )
 
-        dash_table.DataTable(
-            data=tyres.to_dict("records"),
-            page_size=10
+    fig.update_layout(
+        xaxis_title="Lap",
+        yaxis_title="Driver",
+        barmode="stack",
+        # Axis limits
+        xaxis=dict(
+            range=[1, max_lap]
+        ),
+        # Spacing between rows
+        bargap=0.6,
+        # Dark graph background
+        plot_bgcolor="#262626",
+        paper_bgcolor="#262626",
+        # White text for visibility
+        font=dict(
+            color="white"
         )
-    ])
+    )
+
+    return html.Div(
+        style={
+            "backgroundColor": "#808080",
+            "padding": "20px",
+            "minHeight": "100vh"
+        },
+        children=[
+            html.H2(
+                "Tyre Strategy",
+                style={"color": "white"}
+            ),
+            dcc.Graph(figure=fig),
+            dash_table.DataTable(
+                data=tyres.to_dict("records"),
+                page_size=10
+            )
+        ]
+    )
 
 def overtakes_page():
     fig = px.scatter(
