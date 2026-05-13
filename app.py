@@ -5,6 +5,7 @@ import plotly.express as px
 import subprocess
 import sys
 import os
+import pickle
 
 # Paths
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -38,6 +39,55 @@ lap_stats = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "lap_speed_stats.csv")
 tyres = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "tyre_stints.csv")
 overtakes = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "overtakes.csv")
 
+with open(
+    PROJECT_ROOT / "data" / "cache" / "2023" /
+    "2023-03-05_Bahrain_Grand_Prix" /
+    "2023-03-05_Race" /
+    "_extended_timing_data.ff1pkl",
+    "rb"
+) as f:
+
+    extended_timing = pickle.load(f)["data"]
+
+lap_df = extended_timing[0].copy()
+# Ensure consistent types
+lap_df["Driver"] = lap_df["Driver"].astype(str)
+# Keep only rows with valid lap numbers
+lap_df = lap_df[
+    lap_df["NumberOfLaps"].notna()
+].copy()
+# Build finishing classification
+classification = (
+    lap_df.groupby("Driver")
+    .agg(
+        MaxLap=("NumberOfLaps", "max"),
+        FinalTime=("Time", "max")
+    )
+    .reset_index()
+)
+# Sort:
+# 1. Highest lap first
+# 2. Lowest time first
+classification = classification.sort_values(
+    by=["MaxLap", "FinalTime"],
+    ascending=[False, True]
+)
+# Driver name map
+driver_name_map = (
+    tyres[["Driver", "DriverName"]]
+    .drop_duplicates()
+)
+driver_name_map["Driver"] = (
+    driver_name_map["Driver"].astype(str)
+)
+classification = classification.merge(
+    driver_name_map,
+    on="Driver",
+    how="left"
+)
+# Final race order
+race_order = classification["DriverName"].tolist()
+
 # Init app
 app = Dash(__name__)
 app.title = "F1 Data Dashboard"
@@ -47,7 +97,6 @@ app.layout = html.Div([
     dcc.Location(id="url"),
 
     html.H1("F1 Data Dashboard"),
-
     html.Div([
         dcc.Link("Home", href="/"),
         html.Span(" | "),
@@ -108,17 +157,7 @@ def lap_speed_page():
         )
     ])
 
-# Build race finishing order from tyre data
-race_order = (
-    tyres.groupby("DriverName")["LapEnd"]
-    .max()
-    .sort_values(ascending=False)
-    .index
-    .tolist()
-)
-
 def tyre_page():
-
     return html.Div(
         style={
             "backgroundColor": "#808080",
@@ -127,15 +166,12 @@ def tyre_page():
         },
 
         children=[
-
             html.H2(
                 "Tyre Strategy",
                 style={"color": "white"}
             ),
-
             # Sorting controls
             html.Div([
-
                 html.Label(
                     "Sort",
                     style={
@@ -144,7 +180,6 @@ def tyre_page():
                         "marginRight": "10px"
                     }
                 ),
-
                 dcc.Dropdown(
                     id="tyre-sort-mode",
                     options=[
@@ -165,7 +200,6 @@ def tyre_page():
                         "marginRight": "20px"
                     }
                 ),
-
                dcc.RadioItems(
                     id="tyre-sort-direction",
                     options=[
@@ -184,18 +218,14 @@ def tyre_page():
                         "color": "white"
                     }
                 )
-
             ], style={"marginBottom": "20px"}),
-
             dcc.Graph(id="tyre-graph"),
-
             dash_table.DataTable(
                 data=tyres.to_dict("records"),
                 page_size=10
             )
         ]
     )
-
 @app.callback(
     Output("tyre-graph", "figure"),
     Input("tyre-sort-mode", "value"),
@@ -204,7 +234,6 @@ def tyre_page():
 def update_tyre_graph(sort_mode, sort_direction):
 
     max_lap = int(tyres["LapEnd"].max())
-
     compound_colors = {
         "SOFT": "#C20303",
         "MEDIUM": "#E4D729",
@@ -212,16 +241,14 @@ def update_tyre_graph(sort_mode, sort_direction):
         "INTERMEDIATE": "#4EA72E",
         "WET": "#4D93D9"
     }
-
     df = tyres.copy()
-
     # Sorting
     if sort_mode == "alphabetical":
         order = sorted(df["DriverName"].unique())
     else:
         order = race_order
 
-    if sort_direction == "desc":
+    if sort_direction == "asc":
         order = list(reversed(order))
 
     fig = px.bar(
@@ -244,8 +271,8 @@ def update_tyre_graph(sort_mode, sort_direction):
     )
 
     fig.update_traces(
-        marker_line_color="black",
-        marker_line_width=1
+        marker_line_color="grey",
+        marker_line_width=3
     )
 
     fig.update_layout(
