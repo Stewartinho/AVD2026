@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "F1 Title";
+    src: url("/assets/fonts/GrandTorino/GranTorinoTitle-MV4qw.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "F1 Regular";
+    src: url("/assets/fonts/GrandTorino/GranTorino-ALKDL.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "F1 Turbo";
+    src: url("/assets/fonts/GrandTorino/GranTorinoExpanded-51JDB.otf") format("opentype");
+}
+
+body {
+    margin: 0;
+    background-color: #2b2a2a;
+    font-family: "F1 Regular", sans-serif;
+}
+
+h1 {
+    font-family: "F1 Title", sans-serif;
+}

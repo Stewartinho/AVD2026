@@ -96,9 +96,20 @@ app.title = "F1 Data Dashboard"
 app.layout = html.Div([
     dcc.Location(id="url"),
 
-    html.H1("F1 Data Dashboard"),
+    html.H1(
+        "F1 Data Dashboard",
+        style={
+            "fontFamily": "F1 Title",
+            "color": "red",
+            "paddingLeft": "20px"
+        }
+    ),
     html.Div([
-        dcc.Link("Home", href="/"),
+        dcc.Link(
+            "Home",
+            href="/",
+            style={"fontFamily": "F1 Turbo"}
+        ),
         html.Span(" | "),
         dcc.Link("Lap Speeds", href="/lap-speeds"),
         html.Span(" | "),
@@ -106,14 +117,11 @@ app.layout = html.Div([
         html.Span(" | "),
         dcc.Link("Overtakes", href="/overtakes"),
     ]),
-
     html.Hr(),
-
     html.Div(id="page-content")
 ])
 
 # -------- Pages --------
-
 def home_page():
     return html.Div([
         html.H2("Welcome"),
@@ -124,7 +132,6 @@ def home_page():
             html.Li("Overtakes tracking")
         ])
     ])
-
 def lap_speed_page():
     fig = px.line(
         lap_stats,
@@ -132,21 +139,18 @@ def lap_speed_page():
         y="AvgSpeed",
         title="Average Speed per Lap"
     )
-
     fig.add_scatter(
         x=lap_stats["LapNumber"],
         y=lap_stats["StdDevAbove"],
         mode="lines",
         name="+1 Std Dev"
     )
-
     fig.add_scatter(
         x=lap_stats["LapNumber"],
         y=lap_stats["StdDevBelow"],
         mode="lines",
         name="-1 Std Dev"
     )
-
     return html.Div([
         html.H2("Lap Speed Analysis"),
         dcc.Graph(figure=fig),
@@ -156,7 +160,6 @@ def lap_speed_page():
             page_size=10
         )
     ])
-
 def tyre_page():
     return html.Div(
         style={
@@ -269,12 +272,10 @@ def update_tyre_graph(sort_mode, sort_direction):
         color_discrete_map=compound_colors,
         title="Tyre Stints"
     )
-
     fig.update_traces(
         marker_line_color="grey",
         marker_line_width=3
     )
-
     fig.update_layout(
         xaxis_title="Lap",
         yaxis_title="Driver",
@@ -297,14 +298,11 @@ def update_tyre_graph(sort_mode, sort_direction):
         # White text
         font=dict(color="white")
     )
-
     # Ensure labels fully visible
     fig.update_yaxes(
         automargin=True
     )
-
     return fig
-
 
 def overtakes_page():
     fig = px.scatter(
@@ -315,7 +313,6 @@ def overtakes_page():
         hover_data=["OvertakenDriverName"],
         title="Overtakes Map"
     )
-
     return html.Div([
         html.H2("Overtakes"),
         dcc.Graph(figure=fig),
@@ -325,9 +322,7 @@ def overtakes_page():
             page_size=10
         )
     ])
-
 # -------- Routing --------
-
 @app.callback(
     Output("page-content", "children"),
     Input("url", "pathname")
@@ -341,8 +336,6 @@ def display_page(pathname):
         return overtakes_page()
     else:
         return home_page()
-
 # -------- Run --------
-
 if __name__ == "__main__":
     app.run(debug=True)
