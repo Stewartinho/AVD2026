@@ -108,34 +108,141 @@ def lap_speed_page():
         )
     ])
 
+# Build race finishing order from tyre data
+race_order = (
+    tyres.groupby("DriverName")["LapEnd"]
+    .max()
+    .sort_values(ascending=False)
+    .index
+    .tolist()
+)
+
 def tyre_page():
+
+    return html.Div(
+        style={
+            "backgroundColor": "#808080",
+            "padding": "20px",
+            "minHeight": "100vh"
+        },
+
+        children=[
+
+            html.H2(
+                "Tyre Strategy",
+                style={"color": "white"}
+            ),
+
+            # Sorting controls
+            html.Div([
+
+                html.Label(
+                    "Sort",
+                    style={
+                        "color": "white",
+                        "fontWeight": "bold",
+                        "marginRight": "10px"
+                    }
+                ),
+
+                dcc.Dropdown(
+                    id="tyre-sort-mode",
+                    options=[
+                        {
+                            "label": "Alphabetical",
+                            "value": "alphabetical"
+                        },
+                        {
+                            "label": "Race Position",
+                            "value": "race"
+                        }
+                    ],
+                    value="race",
+                    clearable=False,
+                    style={
+                        "width": "220px",
+                        "display": "inline-block",
+                        "marginRight": "20px"
+                    }
+                ),
+
+               dcc.RadioItems(
+                    id="tyre-sort-direction",
+                    options=[
+                        {
+                            "label": "↑ Ascending",
+                            "value": "asc"
+                        },
+                        {
+                            "label": "↓ Descending",
+                            "value": "desc"
+                        }
+                    ],
+                    value="desc",
+                    inline=True,
+                    style={
+                        "color": "white"
+                    }
+                )
+
+            ], style={"marginBottom": "20px"}),
+
+            dcc.Graph(id="tyre-graph"),
+
+            dash_table.DataTable(
+                data=tyres.to_dict("records"),
+                page_size=10
+            )
+        ]
+    )
+
+@app.callback(
+    Output("tyre-graph", "figure"),
+    Input("tyre-sort-mode", "value"),
+    Input("tyre-sort-direction", "value")
+)
+def update_tyre_graph(sort_mode, sort_direction):
+
     max_lap = int(tyres["LapEnd"].max())
 
     compound_colors = {
-        "SOFT": "#FF0000",
-        "MEDIUM": "#FFED01",
-        "HARD": "#E8E8E8",
+        "SOFT": "#C20303",
+        "MEDIUM": "#E4D729",
+        "HARD": "#D1CECE",
         "INTERMEDIATE": "#4EA72E",
         "WET": "#4D93D9"
     }
 
+    df = tyres.copy()
+
+    # Sorting
+    if sort_mode == "alphabetical":
+        order = sorted(df["DriverName"].unique())
+    else:
+        order = race_order
+
+    if sort_direction == "desc":
+        order = list(reversed(order))
+
     fig = px.bar(
-        tyres,
+        df,
         x="StintLength",
         y="DriverName",
         color="Compound",
         orientation="h",
         base="LapStart",
+        category_orders={
+            "DriverName": order
+        },
         hover_data=[
             "LapStart",
             "LapEnd",
             "Compound"
         ],
-        title="Tyre Stints",
-        color_discrete_map=compound_colors
+        color_discrete_map=compound_colors,
+        title="Tyre Stints"
     )
 
-    # Bar borders
     fig.update_traces(
         marker_line_color="black",
         marker_line_width=1
@@ -145,39 +252,32 @@ def tyre_page():
         xaxis_title="Lap",
         yaxis_title="Driver",
         barmode="stack",
-        # Axis limits
+
         xaxis=dict(
             range=[1, max_lap]
         ),
-        # Spacing between rows
-        bargap=0.6,
-        # Dark graph background
-        plot_bgcolor="#262626",
+
+        # More vertical space between rows
+        bargap=0.55,
+
+        # Larger chart height
+        height=1000,
+
+        # Dark backgrounds
+        plot_bgcolor="#3A3A3A",
         paper_bgcolor="#262626",
-        # White text for visibility
-        font=dict(
-            color="white"
-        )
+
+        # White text
+        font=dict(color="white")
     )
 
-    return html.Div(
-        style={
-            "backgroundColor": "#808080",
-            "padding": "20px",
-            "minHeight": "100vh"
-        },
-        children=[
-            html.H2(
-                "Tyre Strategy",
-                style={"color": "white"}
-            ),
-            dcc.Graph(figure=fig),
-            dash_table.DataTable(
-                data=tyres.to_dict("records"),
-                page_size=10
-            )
-        ]
+    # Ensure labels fully visible
+    fig.update_yaxes(
+        automargin=True
     )
+
+    return fig
+
 
 def overtakes_page():
     fig = px.scatter(
