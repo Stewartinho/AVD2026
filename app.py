@@ -320,7 +320,6 @@ def update_tyre_graph(gp_name,sort_mode, sort_direction):
         "WET": "#4D93D9"
     }
     df = tyres.copy()
-    df["DriverColor"] = df["DriverName"].map(team_colors)
     # Sorting
     if sort_mode == "alphabetical":
         order = sorted(df["DriverName"].unique())
@@ -383,10 +382,11 @@ def update_tyre_graph(gp_name,sort_mode, sort_direction):
         .to_dict()
     )
     for tick in fig.layout.yaxis.categoryarray:
+
         team = driver_team_map.get(tick)
-        color = TEAM_COLORS.get(
-            team,
-            "#FFFFFF"
+        color = get_driver_color(
+            tick,
+            team
         )
         fig.add_annotation(
             x=-0.02,
