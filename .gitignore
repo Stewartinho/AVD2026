@@ -1,1 +1,6 @@
-data/
+__pycache__/
+*.pyc
+.vscode/
+
+data/f1_cache/
+data/csvs/

@@ -1,15 +1,110 @@
 from pathlib import Path
 import pandas as pd
-from dash import Dash, html, dcc, dash_table, Input, Output
+from dash import Dash, html, dcc, Input, Output
 import plotly.express as px
 import subprocess
 import sys
-import os
-import pickle
+
+from f1_code.utils import (
+    get_gp_folders,
+    format_gp_name,
+    get_race_folder,
+    load_ff1_pickle,
+    build_driver_map,
+    build_team_map,
+    build_team_color_map,
+    build_driver_color_map,
+)
+GP_FOLDERS = get_gp_folders()
+
+GP_NAME_MAP = {
+    format_gp_name(folder.name): folder.name
+    for folder in GP_FOLDERS
+}
+
+GP_OPTIONS = [
+    {
+        "label": gp_name,
+        "value": gp_name
+    }
+    for gp_name in GP_NAME_MAP.keys()
+]
+
+# --------------------------------------------------
+# Global team / driver colours
+# --------------------------------------------------
+
+first_gp_folder = GP_FOLDERS[0]
+
+race_folder = get_race_folder(first_gp_folder)
+
+driver_info = load_ff1_pickle(
+    race_folder,
+    "driver_info.ff1pkl"
+)
+
+TEAM_COLORS = build_team_color_map(driver_info)
+
+team_colors = build_driver_color_map(driver_info)
+
+def load_csv(gp_name, filename):
+    folder_name = GP_NAME_MAP[gp_name]
+    csv_path = (
+        PROJECT_ROOT /
+        "data" /
+        "csvs" /
+        "2025" /
+        folder_name /
+        filename
+    )
+    return pd.read_csv(csv_path)
+
+def build_race_order(lap_details_df):
+    # Ensure chronological ordering
+    df = lap_details_df.sort_values("Time")
+    # Final recorded row per driver
+    classification = (
+        df.groupby("DriverName")
+        .tail(1)[[
+            "DriverName",
+            "LapNumber",
+            "Time"
+        ]]
+        .rename(columns={
+            "LapNumber": "MaxLap",
+            "Time": "FinalTime"
+        })
+    )
+    # FIA-style classification
+    classification = classification.sort_values(
+        by=["MaxLap", "FinalTime"],
+        ascending=[False, True]
+    )
+    return classification["DriverName"].tolist()
+
+def load_gp_data(gp_name):
+    return {
+        "lap_stats": load_csv(
+            gp_name,
+            "lap_speed_stats.csv"
+        ),
+        "tyres": load_csv(
+            gp_name,
+            "tyre_stints.csv"
+        ),
+        "overtakes": load_csv(
+            gp_name,
+            "overtakes.csv"
+        ),
+        "lap_details": load_csv(
+            gp_name,
+            "lap_details.csv"
+        )
+    }
 
 # Paths
 PROJECT_ROOT = Path(__file__).resolve().parent
-CODE_DIR = PROJECT_ROOT / "code"
+CODE_DIR = PROJECT_ROOT / "f1_code"
 
 # Files to exclude
 EXCLUDED_FILES = {
@@ -17,111 +112,16 @@ EXCLUDED_FILES = {
     "tyres_Q.py"
 }
 
-# Only run once (prevents Dash debug double-run)
-if os.environ.get("WERKZEUG_RUN_MAIN") == "true":
-    # Run all valid Python files
-    for py_file in CODE_DIR.glob("*.py"):
-        if py_file.name in EXCLUDED_FILES:
-            continue
 
-        print(f"Running: {py_file.name}")
-
-        result = subprocess.run(
-            [sys.executable, str(py_file)],
-            cwd=PROJECT_ROOT
-        )
-
-        if result.returncode != 0:
-            raise RuntimeError(f"Failed while running {py_file.name}")
-    
-# Load data
-lap_stats = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "lap_speed_stats.csv")
-tyres = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "tyre_stints.csv")
-overtakes = pd.read_csv(PROJECT_ROOT / "data" / "csvs" / "overtakes.csv")
-lap_details = pd.read_csv(
-    PROJECT_ROOT / "data" / "csvs" / "lap_details.csv"
-)
-
-with open(
-    PROJECT_ROOT / "data" / "cache" / "2023" /
-    "2023-03-05_Bahrain_Grand_Prix" /
-    "2023-03-05_Race" /
-    "_extended_timing_data.ff1pkl",
-    "rb"
-) as f:
-    extended_timing = pickle.load(f)["data"]
-
-lap_df = extended_timing[0].copy()
-# Ensure consistent types
-lap_df["Driver"] = lap_df["Driver"].astype(str)
-# Keep only rows with valid lap numbers
-lap_df = lap_df[
-    lap_df["NumberOfLaps"].notna()
-].copy()
-# Build finishing classification
-classification = (
-    lap_df.groupby("Driver")
-    .agg(
-        MaxLap=("NumberOfLaps", "max"),
-        FinalTime=("Time", "max")
+def get_driver_color(driver_name, team_name=None):
+    if isinstance(team_name, str):
+        for key, value in TEAM_COLORS.items():
+            if key in team_name:
+                return value
+    return team_colors.get(
+        driver_name,
+        "#FFFFFF"
     )
-    .reset_index()
-)
-# Sort:
-# 1. Highest lap first
-# 2. Lowest time first
-classification = classification.sort_values(
-    by=["MaxLap", "FinalTime"],
-    ascending=[False, True]
-)
-# Driver name map
-driver_name_map = (
-    tyres[["Driver", "DriverName"]]
-    .drop_duplicates()
-)
-driver_name_map["Driver"] = (
-    driver_name_map["Driver"].astype(str)
-)
-classification = classification.merge(
-    driver_name_map,
-    on="Driver",
-    how="left"
-)
-# Final race order
-race_order = classification["DriverName"].tolist()
-
-team_colors = {
-    "Max VERSTAPPEN": "#3671C6",
-    "Sergio PEREZ": "#3671C6",
-
-    "Lewis HAMILTON": "#27F4D2",
-    "George RUSSELL": "#27F4D2",
-
-    "Charles LECLERC": "#E80020",
-    "Carlos SAINZ": "#E80020",
-
-    "Lando NORRIS": "#FF8000",
-    "Oscar PIASTRI": "#FF8000",
-
-    "Fernando ALONSO": "#229971",
-    "Lance STROLL": "#229971",
-
-    "Pierre GASLY": "#00AEFF",
-    "Esteban OCON": "#00AEFF",
-
-    "Alexander ALBON": "#1857CE",
-    "Logan SARGEANT": "#1857CE",
-
-    "Yuki TSUNODA": "#437CD1",
-    "Nyck DE VRIES": "#437CD1",
-
-    "Valtteri BOTTAS": "#7C2437",
-    "ZHOU Guanyu": "#7C2437",
-
-    "Nico HULKENBERG": "#CCCCCC",
-    "Kevin MAGNUSSEN": "#CCCCCC",
-}
-
 
 # Init app
 app = Dash(__name__)
@@ -131,6 +131,7 @@ app.title = "F1 Data Dashboard"
 app.layout = html.Div([
     dcc.Location(id="url"),
 
+
     html.H1(
         "F1 Data Dashboard",
         style={
@@ -139,6 +140,18 @@ app.layout = html.Div([
             "paddingLeft": "20px"
         }
     ),
+
+    dcc.Dropdown(
+        id="gp-selector",
+        options=GP_OPTIONS,
+        value=GP_OPTIONS[0]["value"] if GP_OPTIONS else None,
+        clearable=False,
+        style={
+            "width": "350px",
+            "marginBottom": "20px"
+        }
+    ),    
+
     html.Div([
         dcc.Link(
             "Home",
@@ -167,7 +180,11 @@ def home_page():
             html.Li("Overtakes tracking")
         ])
     ])
-def lap_speed_page():
+def lap_speed_page(gp_name):
+
+    data = load_gp_data(gp_name)
+    lap_stats = data["lap_stats"]
+
     fig = px.line(
         lap_stats,
         x="LapNumber",
@@ -215,7 +232,7 @@ def lap_speed_page():
             id="lap-detail-graph"
         )
     ])
-def tyre_page():
+def tyre_page(gp_name):
     return html.Div(
         style={
             "backgroundColor": "#808080",
@@ -280,14 +297,21 @@ def tyre_page():
             dcc.Graph(id="tyre-graph"),
         ]
     )
+
 @app.callback(
     Output("tyre-graph", "figure"),
+    Input("gp-selector", "value"),
     Input("tyre-sort-mode", "value"),
     Input("tyre-sort-direction", "value")
 )
-def update_tyre_graph(sort_mode, sort_direction):
+def update_tyre_graph(gp_name,sort_mode, sort_direction):
 
+    data = load_gp_data(gp_name)
+    tyres = data["tyres"]
+    lap_details = data["lap_details"]
+    race_order = build_race_order(lap_details)
     max_lap = int(tyres["LapEnd"].max())
+
     compound_colors = {
         "SOFT": "#C20303",
         "MEDIUM": "#E4D729",
@@ -352,9 +376,18 @@ def update_tyre_graph(sort_mode, sort_direction):
             b=50
             )
         )
+    driver_team_map = (
+        df[["DriverName", "Team"]]
+        .drop_duplicates()
+        .set_index("DriverName")["Team"]
+        .to_dict()
+    )
     for tick in fig.layout.yaxis.categoryarray:
-        color = team_colors.get(tick, "#FFFFFF")
-
+        team = driver_team_map.get(tick)
+        color = TEAM_COLORS.get(
+            team,
+            "#FFFFFF"
+        )
         fig.add_annotation(
             x=-0.02,
             y=tick,
@@ -375,10 +408,13 @@ def update_tyre_graph(sort_mode, sort_direction):
 
 @app.callback(
     Output("lap-detail-graph", "figure"),
+    Input("gp-selector", "value"),
     Input("avg-speed-graph", "hoverData")
 )
-def update_lap_detail(hoverData):
+def update_lap_detail(gp_name,hoverData):
 
+    data = load_gp_data(gp_name)
+    lap_details = data["lap_details"]
     selected_lap = 1
 
     if hoverData:
@@ -447,11 +483,20 @@ def update_lap_detail(hoverData):
     )
 
     # Team-coloured names
+    driver_team_map = (
+        df[["DriverName", "Team"]]
+        .drop_duplicates()
+        .set_index("DriverName")["Team"]
+        .to_dict()
+    )
+
     for tick in df["DriverName"]:
 
-        color = team_colors.get(
+        team = driver_team_map.get(tick)
+
+        color = get_driver_color(
             tick,
-            "#FFFFFF"
+            team
         )
 
         fig.add_annotation(
@@ -467,25 +512,154 @@ def update_lap_detail(hoverData):
                 size=13
             )
         )
-
     fig.update_yaxes(showticklabels=False)
 
     return fig
 
-def overtakes_page():
+def overtakes_page(gp_name):
+
+    data = load_gp_data(gp_name)
+    overtakes = data["overtakes"]
+
+    # --------------------------------------------------
+    # Build driver -> team map
+    # --------------------------------------------------
+
+    race_folder = get_race_folder(
+        Path("data/f1_cache/2025") /
+        GP_NAME_MAP[gp_name]
+    )
+
+    driver_info = load_ff1_pickle(
+        race_folder,
+        "driver_info.ff1pkl"
+    )
+
+    driver_map = build_driver_map(driver_info)
+    team_map = build_team_map(driver_info)
+
+    # Reverse lookup:
+    # Driver full name -> team
+    full_name_team_map = {}
+
+    for driver_id, full_name in driver_map.items():
+
+        full_name_team_map[full_name] = (
+            team_map.get(driver_id)
+        )
+
+    # --------------------------------------------------
+    # Driver team colours
+    # --------------------------------------------------
+
+    overtakes["Team"] = (
+        overtakes["OvertakingDriverName"]
+        .map(full_name_team_map)
+    )
+
+    # --------------------------------------------------
+    # Axis padding (15%)
+    # --------------------------------------------------
+
+    x_min = overtakes["X"].min()
+    x_max = overtakes["X"].max()
+
+    y_min = overtakes["Y"].min()
+    y_max = overtakes["Y"].max()
+
+    x_range = x_max - x_min
+    y_range = y_max - y_min
+
+    x_pad = x_range * 0.15
+    y_pad = y_range * 0.15
+
+    # --------------------------------------------------
+    # Figure
+    # --------------------------------------------------
+
+    driver_color_map = {}
+
+    for driver in overtakes["OvertakingDriverName"].unique():
+
+        team = full_name_team_map.get(driver)
+        color = "#FFFFFF"
+
+        if isinstance(team, str):
+            for key, value in TEAM_COLORS.items():
+                if key in team:
+                    color = value
+                    break
+        driver_color_map[driver] = color
+
+    # --------------------------------------------------
+    # Scatter plot
+    # --------------------------------------------------
+
     fig = px.scatter(
         overtakes,
         x="X",
         y="Y",
+
         color="OvertakingDriverName",
-        hover_data=["OvertakenDriverName"],
+
+        color_discrete_map=driver_color_map,
+
+        hover_data={
+            "OvertakingDriverName": True,
+            "OvertakenDriverName": True,
+            "Team": False,
+            "X": False,
+            "Y": False
+        },
+
         title="Overtakes Map"
     )
+
+    fig.update_traces(
+        marker=dict(
+            size=9,
+            line=dict(
+                color="black",
+                width=1
+            )
+        )
+    )
+
+    # Equal X/Y scaling
+    fig.update_yaxes(
+        scaleanchor="x",
+        scaleratio=1,
+        range=[
+            y_min - y_pad,
+            y_max + y_pad
+        ]
+    )
+
+    fig.update_xaxes(
+        range=[
+            x_min - x_pad,
+            x_max + x_pad
+        ]
+    )
+
     fig.update_layout(
         plot_bgcolor="#8D8D8D",
         paper_bgcolor="#1A1919",
-        font=dict(color="white")
+        font=dict(color="white"),
+       # Square figure
+        width=950,
+        height=950,
+
+        margin=dict(
+            l=40,
+            r=40,
+            t=80,
+            b=40
+        ),
+
+        showlegend=True
     )
+
     return html.Div([
         html.H2("Overtakes"),
         dcc.Graph(figure=fig)
@@ -493,17 +667,41 @@ def overtakes_page():
 # -------- Routing --------
 @app.callback(
     Output("page-content", "children"),
-    Input("url", "pathname")
+    Input("url", "pathname"),
+    Input("gp-selector", "value")
 )
-def display_page(pathname):
+def display_page(pathname,gp_name):
     if pathname == "/lap-speeds":
-        return lap_speed_page()
+        return lap_speed_page(gp_name)
     elif pathname == "/tyres":
-        return tyre_page()
+        return tyre_page(gp_name)
     elif pathname == "/overtakes":
-        return overtakes_page()
+        return overtakes_page(gp_name)
     else:
         return home_page()
 # -------- Run --------
 if __name__ == "__main__":
-    app.run(debug=True)
+    # -----------------------------------------
+    # RUN DATA GENERATION ONCE
+    # -----------------------------------------
+    for py_file in CODE_DIR.glob("*.py"):
+        if py_file.name in EXCLUDED_FILES:
+            continue
+
+        print(f"Running: {py_file.name}")
+
+        result = subprocess.run(
+            [sys.executable, str(py_file)],
+            cwd=PROJECT_ROOT
+        )
+        if result.returncode != 0:
+            raise RuntimeError(
+                f"Failed while running {py_file.name}"
+            )
+    # -----------------------------------------
+    # START DASH
+    # -----------------------------------------
+    app.run(
+        debug=True,
+        use_reloader=False
+    )
