@@ -14,7 +14,7 @@ from utils import (
 # =========================================================
 for gp_folder in get_gp_folders():
 
-    print(f"\nProcessing lap details: {gp_folder.name}")
+    print(f"\nProcessing lap details: {ascii(gp_folder.name)}")
 
     race_folder = get_race_folder(gp_folder)
 
@@ -58,7 +58,7 @@ for gp_folder in get_gp_folders():
     )
 
     lap_df["Team"] = (
-        lap_df["DriverName"].map(team_map)
+        lap_df["Driver"].map(team_map)
     )
 
     lap_df["LapNumber"] = (
@@ -133,4 +133,4 @@ for gp_folder in get_gp_folders():
         index=False
     )
 
-    print(f"✅ Saved to {output}")
+    print(f"Saved to {ascii(output)}")

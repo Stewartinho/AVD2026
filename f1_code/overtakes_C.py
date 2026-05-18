@@ -14,7 +14,7 @@ from utils import (
 # =========================================================
 for gp_folder in get_gp_folders():
 
-    print(f"\nProcessing overtakes: {gp_folder.name}")
+    print(f"\nProcessing overtakes: {ascii(gp_folder.name)}")
 
     race_folder = get_race_folder(gp_folder)
 
@@ -69,46 +69,45 @@ for gp_folder in get_gp_folders():
     results = []
 
     times = pivot.index
+    import numpy as np
 
     # =====================================================
-    # DETECT OVERTAKES
+    # DETECT OVERTAKES (HIGH PERFORMANCE NUMPY VECTORIZED)
     # =====================================================
-    for i in range(1, len(times)):
+    pivot_values = pivot.values
+    drivers = list(pivot.columns)
 
+    # Identify indices where any driver's position changed
+    has_change = np.any(pivot_values[1:] != pivot_values[:-1], axis=1)
+    change_indices = np.where(has_change)[0] + 1
+
+    for i in change_indices:
         t = times[i]
+        curr = pivot_values[i]
+        prev = pivot_values[i - 1]
 
-        prev_t = times[i - 1]
+        for d_idx, driver in enumerate(drivers):
+            curr_pos = curr[d_idx]
+            prev_pos = prev[d_idx]
 
-        curr = pivot.loc[t]
-
-        prev = pivot.loc[prev_t]
-
-        for driver in pivot.columns:
-
-            if (
-                pd.isna(curr[driver])
-                or pd.isna(prev[driver])
-            ):
+            if pd.isna(curr_pos) or pd.isna(prev_pos):
                 continue
 
             # Driver gained position
-            if curr[driver] < prev[driver]:
+            if curr_pos < prev_pos:
 
-                candidates = [
-                    d for d in pivot.columns
-                    if (
-                        prev[d] < prev[driver]
-                        and curr[d] > curr[driver]
-                    )
-                ]
+                for other_idx, other in enumerate(drivers):
+                    if other_idx == d_idx:
+                        continue
 
-                for other in candidates:
+                    curr_other = curr[other_idx]
+                    prev_other = prev[other_idx]
+
+                    if pd.isna(curr_other) or pd.isna(prev_other):
+                        continue
 
                     # Confirm swap
-                    if (
-                        prev[driver] > prev[other]
-                        and curr[driver] < curr[other]
-                    ):
+                    if prev_pos > prev_other and curr_pos < curr_other:
 
                         def get_status_and_xy(d):
 
@@ -144,13 +143,13 @@ for gp_folder in get_gp_folders():
                             "Time": t,
                             "OvertakingDriver": driver,
                             "OvertakingDriverName": overtaking_name,
-                            "OvertakingTeam": team_map.get(overtaking_name),
+                            "OvertakingTeam": team_map.get(driver),
 
                             "OvertakenDriver": other,
                             "OvertakenDriverName": overtaken_name,
-                            "OvertakenTeam": team_map.get(overtaken_name),
-                            "FromPosition": int(prev[driver]),
-                            "ToPosition": int(curr[driver]),
+                            "OvertakenTeam": team_map.get(other),
+                            "FromPosition": int(prev_pos),
+                            "ToPosition": int(curr_pos),
                             "X": x,
                             "Y": y
                         })
@@ -195,4 +194,4 @@ for gp_folder in get_gp_folders():
         index=False
     )
 
-    print(f"✅ Saved to {output}")
+    print(f"Saved to {ascii(output)}")

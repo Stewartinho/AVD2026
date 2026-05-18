@@ -2,5 +2,5 @@ __pycache__/
 *.pyc
 .vscode/
 
-data/f1_cache/
-data/csvs/
+data/
+*.typ

@@ -1,24 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap');
+
+/* Override GrandTorino fonts with premium Rajdhani & Inter */
 @font-face {
     font-family: "F1 Title";
-    src: url("/assets/fonts/GrandTorino/GranTorinoTitle-MV4qw.otf") format("opentype");
+    src: local("Rajdhani Bold"), url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&display=swap');
 }
 
 @font-face {
     font-family: "F1 Regular";
-    src: url("/assets/fonts/GrandTorino/GranTorino-ALKDL.otf") format("opentype");
-}
-
-@font-face {
-    font-family: "F1 Turbo";
-    src: url("/assets/fonts/GrandTorino/GranTorinoExpanded-51JDB.otf") format("opentype");
+    src: local("Inter"), url('https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap');
 }
 
 body {
     margin: 0;
-    background-color: #2b2a2a;
-    font-family: "F1 Regular", sans-serif;
+    background-color: #F3F4F6 !important; /* Cool light metallic gray */
+    color: #111827 !important; /* Crisp dark charcoal for legibility */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
 }
 
-h1 {
-    font-family: "F1 Title", sans-serif;
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Rajdhani", sans-serif !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #111827 !important;
+}
+
+/* Beautiful F1 Card Styling */
+.card {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+    border-radius: 8px !important;
+}
+
+.card-header {
+    background-color: #F9FAFB !important;
+    border-bottom: 1px solid #E5E7EB !important;
+    font-family: "Rajdhani", sans-serif !important;
+    font-weight: 700 !important;
+}
+
+/* Dropdowns style refinement */
+.Select-control {
+    background-color: #FFFFFF !important;
+    border-color: #D1D5DB !important;
+    color: #111827 !important;
+}
+
+/* Custom Tab styling to bring the F1 Red active indicator */
+.nav-tabs {
+    border-bottom: 2px solid #E5E7EB !important;
+}
+
+.nav-tabs .nav-link {
+    color: #4B5563 !important;
+    font-family: "Rajdhani", sans-serif !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    border: none !important;
+    border-bottom: 3px solid transparent !important;
+    background: transparent !important;
+    padding: 10px 20px !important;
+    transition: all 0.2s ease !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: #FF1801 !important;
+    border-bottom: 3px solid #FF1801 !important;
+    background: transparent !important;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #FF1801 !important;
+    border-bottom: 3px solid #FF180188 !important;
 }

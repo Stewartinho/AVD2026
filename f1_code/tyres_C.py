@@ -15,7 +15,7 @@ from utils import (
 
 for gp_folder in get_gp_folders("2025"):
 
-    print(f"\nProcessing {gp_folder.name}")
+    print(f"\nProcessing {ascii(gp_folder.name)}")
 
     race_folder = get_race_folder(gp_folder)
 
@@ -183,7 +183,7 @@ for gp_folder in get_gp_folders("2025"):
             driver_stints.append({
                 "Driver": driver,
                 "DriverName": driver_name,
-                "Team": team_map.get(driver_name),
+                "Team": team_map.get(driver),
                 "Stint": int(stint),
                 "Compound": compound,
                 "LapStart": int(lap_start)
@@ -253,4 +253,4 @@ for gp_folder in get_gp_folders("2025"):
         index=False
     )
 
-    print(f"  Saved -> {output}")
+    print(f"  Saved -> {ascii(output)}")
